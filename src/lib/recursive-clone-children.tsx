@@ -1,9 +1,9 @@
 // Utility for recursively cloning React children with props
-import * as React from 'react'
+import * as React from "react"
 
 type RecursiveCloneChildrenProps = {
-  children: React.ReactNode
-  isChildrenRecursive?: boolean
+	children: React.ReactNode
+	isChildrenRecursive?: boolean
 }
 
 /**
@@ -22,29 +22,33 @@ type RecursiveCloneChildrenProps = {
  * const cloned = recursiveCloneChildren(children, { className: 'my-class' }, false)
  */
 export function recursiveCloneChildren<T extends Record<string, unknown>>(
-  children: React.ReactNode,
-  props: T | ((child: React.ReactElement) => T),
-  isChildrenRecursive = true,
+	children: React.ReactNode,
+	props: T | ((child: React.ReactElement) => T),
+	isChildrenRecursive = true
 ): React.ReactNode {
-  return React.Children.map(children, (child) => {
-    if (!React.isValidElement(child)) {
-      return child
-    }
+	return React.Children.map(children, (child) => {
+		if (!React.isValidElement(child)) {
+			return child
+		}
 
-    const childProps = typeof props === 'function' ? props(child) : props
+		const childProps = typeof props === "function" ? props(child) : props
 
-    // If the child has children and we want recursive cloning
-    if (isChildrenRecursive && child.props && (child.props as RecursiveCloneChildrenProps).children) {
-      return React.cloneElement(child, {
-        ...childProps,
-        children: recursiveCloneChildren(
-          (child.props as RecursiveCloneChildrenProps).children,
-          props,
-          isChildrenRecursive,
-        ),
-      } as React.Attributes)
-    }
+		// If the child has children and we want recursive cloning
+		if (
+			isChildrenRecursive &&
+			child.props &&
+			(child.props as RecursiveCloneChildrenProps).children
+		) {
+			return React.cloneElement(child, {
+				...childProps,
+				children: recursiveCloneChildren(
+					(child.props as RecursiveCloneChildrenProps).children,
+					props,
+					isChildrenRecursive
+				),
+			} as React.Attributes)
+		}
 
-    return React.cloneElement(child, childProps as React.Attributes)
-  })
+		return React.cloneElement(child, childProps as React.Attributes)
+	})
 }

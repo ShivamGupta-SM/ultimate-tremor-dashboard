@@ -1,8 +1,9 @@
 // Tailwind Variants wrapper with custom tailwind-merge config
-import { createTV } from 'tailwind-variants'
-export type { VariantProps, ClassValue } from 'tailwind-variants'
+import { createTV } from "tailwind-variants"
 
-import { twMergeConfig } from '@/lib/cn'
+export type { ClassValue, VariantProps } from "tailwind-variants"
+
+import { twMergeConfig } from "@/lib/cn"
 
 /**
  * Customized Tailwind Variants instance
@@ -28,5 +29,5 @@ import { twMergeConfig } from '@/lib/cn'
  * })
  */
 export const tv = createTV({
-  twMergeConfig,
+	twMergeConfig,
 })

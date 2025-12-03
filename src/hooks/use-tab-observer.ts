@@ -1,11 +1,11 @@
 // Tab observer hook for tracking active tab indicator position
-'use client'
+"use client"
 
-import * as React from 'react'
+import * as React from "react"
 
 type TabIndicatorStyle = {
-  width: number
-  left: number
+	width: number
+	left: number
 }
 
 /**
@@ -36,51 +36,51 @@ type TabIndicatorStyle = {
  * )
  */
 export function useTabObserver(
-  activeValue: string,
-  containerRef: React.RefObject<HTMLElement | null>,
+	activeValue: string,
+	containerRef: React.RefObject<HTMLElement | null>
 ): { indicatorStyle: TabIndicatorStyle } {
-  const [indicatorStyle, setIndicatorStyle] = React.useState<TabIndicatorStyle>({
-    width: 0,
-    left: 0,
-  })
+	const [indicatorStyle, setIndicatorStyle] = React.useState<TabIndicatorStyle>({
+		width: 0,
+		left: 0,
+	})
 
-  React.useEffect(() => {
-    const container = containerRef.current
-    if (!container) return
+	React.useEffect(() => {
+		const container = containerRef.current
+		if (!container) return
 
-    const updateIndicator = () => {
-      const activeTab = container.querySelector(`[data-value="${activeValue}"]`) as HTMLElement
-      if (activeTab) {
-        const containerRect = container.getBoundingClientRect()
-        const tabRect = activeTab.getBoundingClientRect()
-        setIndicatorStyle({
-          width: tabRect.width,
-          left: tabRect.left - containerRect.left,
-        })
-      }
-    }
+		const updateIndicator = () => {
+			const activeTab = container.querySelector(`[data-value="${activeValue}"]`) as HTMLElement
+			if (activeTab) {
+				const containerRect = container.getBoundingClientRect()
+				const tabRect = activeTab.getBoundingClientRect()
+				setIndicatorStyle({
+					width: tabRect.width,
+					left: tabRect.left - containerRect.left,
+				})
+			}
+		}
 
-    // Initial update
-    updateIndicator()
+		// Initial update
+		updateIndicator()
 
-    // Observe resize changes
-    const resizeObserver = new ResizeObserver(updateIndicator)
-    resizeObserver.observe(container)
+		// Observe resize changes
+		const resizeObserver = new ResizeObserver(updateIndicator)
+		resizeObserver.observe(container)
 
-    // Observe DOM changes (e.g., when tabs are added/removed)
-    const mutationObserver = new MutationObserver(updateIndicator)
-    mutationObserver.observe(container, {
-      childList: true,
-      subtree: true,
-      attributes: true,
-      attributeFilter: ['data-value'],
-    })
+		// Observe DOM changes (e.g., when tabs are added/removed)
+		const mutationObserver = new MutationObserver(updateIndicator)
+		mutationObserver.observe(container, {
+			childList: true,
+			subtree: true,
+			attributes: true,
+			attributeFilter: ["data-value"],
+		})
 
-    return () => {
-      resizeObserver.disconnect()
-      mutationObserver.disconnect()
-    }
-  }, [activeValue, containerRef])
+		return () => {
+			resizeObserver.disconnect()
+			mutationObserver.disconnect()
+		}
+	}, [activeValue, containerRef])
 
-  return { indicatorStyle }
+	return { indicatorStyle }
 }

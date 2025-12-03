@@ -1,22 +1,22 @@
 // Tremor Toaster [v0.0.0]
 
-'use client';
+"use client"
 
-import { useToast } from '@/lib/useToast.js';
+import { useToast } from "@/lib/useToast.js"
 
-import { Toast, ToastProvider, ToastViewport } from './Toast';
+import { Toast, ToastProvider, ToastViewport } from "./Toast"
 
 const Toaster = () => {
-  const { toasts } = useToast();
+	const { toasts } = useToast()
 
-  return (
-    <ToastProvider swipeDirection="right">
-      {toasts.map(({ id, ...props }) => {
-        return <Toast key={id} {...props} />;
-      })}
-      <ToastViewport />
-    </ToastProvider>
-  );
-};
+	return (
+		<ToastProvider swipeDirection="right">
+			{toasts.map(({ id, ...props }) => {
+				return <Toast key={id} {...props} />
+			})}
+			<ToastViewport />
+		</ToastProvider>
+	)
+}
 
-export { Toaster };
+export { Toaster }
