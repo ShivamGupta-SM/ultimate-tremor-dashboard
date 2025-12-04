@@ -414,7 +414,7 @@ function ViewOptions<TData>({ table }: DataTableViewOptionsProps<TData>) {
 									const column = table.getColumn(item.id)
 									if (!column) return null
 									return (
-										<div key={column.id} className={cx(!column.getCanHide() && "hidden")}>
+										<div key={column.id} className={cx(column!.getCanHide() && "hidden")}>
 											<ListItem column={column} item={item} index={index} />
 										</div>
 									)

@@ -222,15 +222,15 @@ export default function Example() {
 			<Divider className="my-4" />
 			<dl className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
 				{summary.map((item) => (
-					<Card key={item.name} className="!pb-2">
+					<Card key={item.name} className="pb-2!">
 						<div className="flex items-center space-x-1.5">
 							<dt className="text-sm text-gray-500 dark:text-gray-500">{item.name}</dt>
 							{item.changeType === "positive" ? (
-								<Badge variant="success" className="!px-1.5 !py-0.5">
+								<Badge variant="success" size="sm">
 									{item.change}
 								</Badge>
 							) : (
-								<Badge variant="error" className="!px-1.5 !py-0.5">
+								<Badge variant="error" size="sm">
 									{item.change}
 								</Badge>
 							)}
@@ -249,7 +249,7 @@ export default function Example() {
 							showYAxis={false}
 							showLegend={false}
 							startEndOnly={true}
-							className="mt-4 !h-36"
+							className="mt-4 h-36!"
 						/>
 					</Card>
 				))}

@@ -85,10 +85,10 @@ export default function Example() {
 					{data.length}
 				</span>
 			</div>
-			<Divider className="!my-4" />
+			<Divider className="my-4!" />
 			<dl className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
 				{data.map((item) => (
-					<Card key={item.name} className="relative flex flex-col justify-between !p-2">
+					<Card key={item.name} className="relative flex flex-col justify-between p-2!">
 						<div className="relative h-28">
 							<ContentPlaceholder />
 							<span className="absolute inset-x-0 bottom-0 left-4 flex size-12 translate-y-1/2 items-center justify-center rounded-md border border-gray-200 bg-white p-1 shadow-sm dark:border-gray-800 dark:bg-[#090E1A]">

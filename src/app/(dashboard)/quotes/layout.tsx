@@ -2,9 +2,9 @@
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import type React from "react"
+import { siteConfig } from "@/app/siteConfig"
 import { TabNavigation, TabNavigationLink } from "@/components/TabNavigation"
 import { MetricsCards } from "@/components/ui/homepage/MetricsCards"
-import { siteConfig } from "@/app/siteConfig"
 
 const navigation = [
 	{ name: "Overview", href: siteConfig.baseLinks.quotes.overview },

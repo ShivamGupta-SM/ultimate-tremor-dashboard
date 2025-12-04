@@ -70,7 +70,7 @@ export default function Example() {
 						<RiExternalLinkLine className="size-4" aria-hidden={true} />
 					</a>
 				</p>
-				<Card className="mt-8 overflow-hidden !p-0">
+				<Card className="mt-8 overflow-hidden p-0!">
 					<div className="flex items-start space-x-10 px-6 py-2">
 						<ul className="w-full divide-y divide-gray-200 text-sm text-gray-500 dark:divide-gray-800 dark:text-gray-500">
 							{data.map((item) => (

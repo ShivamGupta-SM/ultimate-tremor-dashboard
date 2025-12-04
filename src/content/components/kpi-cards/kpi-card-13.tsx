@@ -34,7 +34,7 @@ export default function Example() {
 		<div className="obfuscate">
 			<dl className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
 				{data.map((item) => (
-					<Card key={item.name} className="!p-0">
+					<Card key={item.name} className="p-0!">
 						<div className="flex items-center space-x-3 px-6 pt-6">
 							<ProgressCircle value={item.progress} radius={25} strokeWidth={5}>
 								<span className="text-xs font-medium text-gray-900 dark:text-gray-50">

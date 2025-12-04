@@ -21,7 +21,7 @@ const data = [
 export default function Example() {
 	return (
 		<div className="obfuscate">
-			<Card className="!p-0">
+			<Card className="p-0!">
 				<div className="p-6">
 					<h3 className="font-medium text-gray-900 dark:text-gray-50">Sales and profit overview</h3>
 					<p className="mt-1 text-sm/6 text-gray-500 dark:text-gray-500">

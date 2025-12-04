@@ -49,7 +49,7 @@ export default function Example() {
 										<RiArrowDownSLine className="-mr-1 size-5 shrink-0" aria-hidden={true} />
 									</button>
 								</DropdownMenuTrigger>
-								<DropdownMenuContent className="!min-w-[calc(var(--radix-dropdown-menu-trigger-width))]">
+								<DropdownMenuContent className="min-w-[calc(var(--radix-dropdown-menu-trigger-width))]!">
 									{datepickerCategories.map((item) => (
 										<DropdownMenuItem key={item.value} onClick={() => handleItemClick(item.label)}>
 											{item.label}
@@ -61,7 +61,7 @@ export default function Example() {
 					</div>
 				</div>
 				{/* gradient for demo purpose */}
-				<div className="absolute inset-x-0 bottom-0 -mb-1 h-14 rounded-b-lg bg-gradient-to-t from-white via-white to-transparent dark:from-gray-950 dark:via-gray-950 dark:to-transparent" />
+				<div className="absolute inset-x-0 bottom-0 -mb-1 h-14 rounded-b-lg bg-linear-to-t from-white via-white to-transparent dark:from-gray-950 dark:via-gray-950 dark:to-transparent" />
 			</div>
 		</div>
 	)

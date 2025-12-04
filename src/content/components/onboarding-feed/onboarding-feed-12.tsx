@@ -11,9 +11,9 @@ const layoutTypes = [
 ]
 
 const TableLayout = () => (
-	<div className="mt-4 h-28 overflow-hidden rounded-md bg-gradient-to-b from-blue-200 to-transparent to-[80%] p-px dark:from-blue-400">
+	<div className="mt-4 h-28 overflow-hidden rounded-md bg-linear-to-b from-blue-200 to-transparent to-[80%] p-px dark:from-blue-400">
 		<div className="relative rounded-[5px] bg-white p-4 dark:bg-gray-900">
-			<div className="absolute inset-0 h-full bg-gradient-to-b from-transparent to-white to-[85%] dark:to-gray-950" />
+			<div className="absolute inset-0 h-full bg-linear-to-b from-transparent to-white to-[85%] dark:to-gray-950" />
 			<div className="flex flex-nowrap gap-2">
 				<div className="h-4 w-full rounded bg-blue-400" aria-hidden="true" />
 				<div className="h-4 w-full rounded bg-blue-400" aria-hidden="true" />
@@ -33,9 +33,9 @@ const TableLayout = () => (
 )
 
 const GridLayout = () => (
-	<div className="mt-4 h-28 overflow-hidden rounded-md bg-gradient-to-b from-blue-200 to-transparent to-[80%] p-px dark:from-blue-400">
+	<div className="mt-4 h-28 overflow-hidden rounded-md bg-linear-to-b from-blue-200 to-transparent to-[80%] p-px dark:from-blue-400">
 		<div className="relative rounded-[5px] bg-white p-4 dark:bg-gray-900">
-			<div className="absolute inset-0 h-full bg-gradient-to-b from-transparent to-white to-[70%] dark:to-gray-950" />
+			<div className="absolute inset-0 h-full bg-linear-to-b from-transparent to-white to-[70%] dark:to-gray-950" />
 			<div className="flex flex-nowrap gap-2">
 				<div className="h-4 w-full rounded bg-blue-400" aria-hidden="true" />
 			</div>
@@ -58,9 +58,9 @@ const GridLayout = () => (
 )
 
 const ListLayout = () => (
-	<div className="mt-4 h-28 overflow-hidden rounded-md bg-gradient-to-b from-blue-200 to-transparent to-[80%] p-px dark:from-blue-400">
+	<div className="mt-4 h-28 overflow-hidden rounded-md bg-linear-to-b from-blue-200 to-transparent to-[80%] p-px dark:from-blue-400">
 		<div className="relative rounded-[5px] bg-white p-4 dark:bg-gray-900">
-			<div className="absolute inset-0 h-full bg-gradient-to-b from-transparent to-white to-[80%] dark:to-gray-950" />
+			<div className="absolute inset-0 h-full bg-linear-to-b from-transparent to-white to-[80%] dark:to-gray-950" />
 			<div className="flex flex-nowrap gap-2">
 				<div className="h-4 w-full rounded bg-blue-400" aria-hidden="true" />
 			</div>
@@ -107,7 +107,7 @@ export default function Employees() {
 
 	return (
 		<div className="obfuscate">
-			<div className="!mx-auto max-w-lg">
+			<div className="mx-auto! max-w-lg">
 				<div
 					key={`header-${animationKey}`}
 					style={{ animation: "revealBottom 300ms ease-in-out backwards" }}
@@ -177,7 +177,7 @@ export default function Employees() {
 				<Button
 					variant="secondary"
 					onClick={resetAnimation}
-					className="group !mx-auto mt-8 flex gap-2"
+					className="group mx-auto! mt-8 flex gap-2"
 				>
 					<RiRefreshLine
 						aria-hidden="true"

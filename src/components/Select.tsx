@@ -1,4 +1,7 @@
-// Tremor Select [v0.0.3]
+// Tremor Select [v0.1.0]
+// Improvements: aria-invalid support, aria-describedby, JSDoc, type exports
+
+"use client"
 
 import * as SelectPrimitives from "@radix-ui/react-select"
 import { RiArrowDownSLine, RiArrowUpSLine, RiCheckLine, RiExpandUpDownLine } from "@remixicon/react"
@@ -8,7 +11,26 @@ import type { DateRange } from "react-day-picker"
 
 import { cx, focusInput, hasErrorInput } from "@/lib/utils"
 
-const Select = SelectPrimitives.Root
+/**
+ * Select - Root component for select dropdowns
+ *
+ * Uses a mounted check to prevent hydration mismatches with Radix UI's internal ID generation.
+ */
+interface SelectProps extends React.ComponentPropsWithoutRef<typeof SelectPrimitives.Root> {}
+
+function Select({ children, ...props }: SelectProps) {
+	const [mounted, setMounted] = React.useState(false)
+
+	React.useEffect(() => {
+		setMounted(true)
+	}, [])
+
+	if (!mounted) {
+		return null
+	}
+
+	return <SelectPrimitives.Root {...props}>{children}</SelectPrimitives.Root>
+}
 Select.displayName = "Select"
 
 const SelectGroup = SelectPrimitives.Group
@@ -20,7 +42,7 @@ SelectValue.displayName = "SelectValue"
 const selectTriggerStyles = [
 	cx(
 		// base
-		"group/trigger flex w-full select-none items-center justify-between gap-2 truncate rounded-md border px-3 py-2 shadow-sm outline-none transition sm:text-sm",
+		"group/trigger flex w-full select-none items-center justify-between gap-2 truncate rounded-md border px-3 py-2 shadow-xs outline-none transition sm:text-sm",
 		// border color
 		"border-gray-300 dark:border-gray-800",
 		// text color
@@ -34,21 +56,45 @@ const selectTriggerStyles = [
 		// disabled
 		"data-[disabled]:bg-gray-100 data-[disabled]:text-gray-400",
 		"data-[disabled]:dark:border-gray-700 data-[disabled]:dark:bg-gray-800 data-[disabled]:dark:text-gray-500",
-		focusInput
-		// invalid (optional)
-		// "aria-[invalid=true]:dark:ring-red-400/20 aria-[invalid=true]:ring-2 aria-[invalid=true]:ring-red-200 aria-[invalid=true]:border-red-500 invalid:ring-2 invalid:ring-red-200 invalid:border-red-500"
+		focusInput,
+		// aria-invalid styling for accessibility
+		"aria-[invalid=true]:border-red-500 aria-[invalid=true]:ring-2 aria-[invalid=true]:ring-red-200",
+		"aria-[invalid=true]:dark:border-red-500 aria-[invalid=true]:dark:ring-red-400/20"
 	),
 ]
 
+/**
+ * Props for the SelectTrigger component
+ */
+interface SelectTriggerProps
+	extends React.ComponentPropsWithoutRef<typeof SelectPrimitives.Trigger> {
+	/** Whether the select has an error state */
+	hasError?: boolean
+	/** ID of the error message element for aria-describedby */
+	errorId?: string
+}
+
+/**
+ * SelectTrigger - The button that opens the select dropdown
+ *
+ * @example
+ * <Select>
+ *   <SelectTrigger hasError={!!error} errorId="select-error">
+ *     <SelectValue placeholder="Select an option" />
+ *   </SelectTrigger>
+ *   <SelectContent>...</SelectContent>
+ * </Select>
+ * {error && <span id="select-error">{error}</span>}
+ */
 const SelectTrigger = React.forwardRef<
 	React.ElementRef<typeof SelectPrimitives.Trigger>,
-	React.ComponentPropsWithoutRef<typeof SelectPrimitives.Trigger> & {
-		hasError?: boolean
-	}
->(({ className, hasError, children, ...props }, forwardedRef) => {
+	SelectTriggerProps
+>(({ className, hasError, errorId, children, ...props }, forwardedRef) => {
 	return (
 		<SelectPrimitives.Trigger
 			ref={forwardedRef}
+			aria-invalid={hasError || undefined}
+			aria-describedby={errorId}
 			className={cx(selectTriggerStyles, hasError ? hasErrorInput : "", className)}
 			tremor-id="tremor-raw"
 			{...props}
@@ -64,6 +110,7 @@ const SelectTrigger = React.forwardRef<
 						// disabled
 						"group-data-[disabled]/trigger:text-gray-300 group-data-[disabled]/trigger:dark:text-gray-600"
 					)}
+					aria-hidden="true"
 				/>
 			</SelectPrimitives.Icon>
 		</SelectPrimitives.Trigger>
@@ -334,4 +381,5 @@ export {
 	SelectSeparator,
 	SelectTrigger,
 	SelectValue,
+	type SelectProps,
 }

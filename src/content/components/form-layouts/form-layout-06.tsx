@@ -141,7 +141,7 @@ export default function Example() {
 										key={plan.name}
 										value={plan.name}
 										id={plan.name}
-										className="rounded-lg !border-gray-200 !p-0"
+										className="rounded-lg border-gray-200! p-0!"
 									>
 										<div className="flex items-start space-x-4 p-6">
 											<RadioCardIndicator className="mt-1" />
@@ -219,7 +219,7 @@ export default function Example() {
 						</div>
 					</div>
 				</div>
-				<Divider className="!my-10" />
+				<Divider className="my-10!" />
 				<div className="flex items-center justify-end space-x-4">
 					<Button variant="secondary">Cancel</Button>
 					<Button type="submit">Update</Button>

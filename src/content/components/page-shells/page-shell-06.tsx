@@ -109,7 +109,7 @@ export default function Example() {
 									<option value="2">Last edited</option>
 									<option value="3">Size</option>
 								</SelectNative>
-								<Button className="gap-1.5 !py-2">
+								<Button className="gap-1.5 py-2!">
 									<RiAddFill className="-ml-1 size-5 shrink-0" aria-hidden={true} />
 									Add report
 								</Button>
@@ -117,7 +117,7 @@ export default function Example() {
 						</div>
 						<dl className="mt-6 space-y-4">
 							{data.map((item) => (
-								<Card key={item.id} className="!p-4 hover:bg-gray-50 hover:dark:bg-gray-900">
+								<Card key={item.id} className="p-4! hover:bg-gray-50 hover:dark:bg-gray-900">
 									{/* content placeholder */}
 									<div className="flex items-center justify-between">
 										<div className="flex items-center space-x-4 truncate">

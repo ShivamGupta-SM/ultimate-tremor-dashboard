@@ -61,7 +61,7 @@ export default function Example() {
 	const [extended, setExtended] = React.useState(false)
 	return (
 		<div className="obfuscate">
-			<Card className="!p-0 sm:mx-auto sm:max-w-lg">
+			<Card className="p-0! sm:mx-auto sm:max-w-lg">
 				<div className="flex items-center justify-between border-b border-gray-200 p-6 dark:border-gray-900">
 					<p className="font-medium text-gray-900 dark:text-gray-50">Top pages</p>
 					<p className="text-xs font-medium uppercase text-gray-500 dark:text-gray-500">Visitors</p>
@@ -73,7 +73,7 @@ export default function Example() {
 					className={`flex justify-center ${
 						extended
 							? "px-6 pb-6"
-							: "absolute inset-x-0 bottom-0 rounded-b-lg bg-gradient-to-t from-white to-transparent dark:from-[#090E1A] py-7"
+							: "absolute inset-x-0 bottom-0 rounded-b-lg bg-linear-to-t from-white to-transparent dark:from-[#090E1A] py-7"
 					}`}
 				>
 					<Button variant="secondary" onClick={() => setExtended(!extended)}>

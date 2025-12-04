@@ -90,7 +90,7 @@ export default function Example() {
 					valueFormatter={valueFormatter}
 					showYAxis={false}
 					fill="solid"
-					className="mt-6 hidden !h-48 sm:block"
+					className="mt-6 hidden h-48! sm:block"
 				/>
 				<AreaChart
 					data={data}
@@ -101,7 +101,7 @@ export default function Example() {
 					startEndOnly={true}
 					showYAxis={false}
 					fill="solid"
-					className="mt-6 !h-48 sm:hidden"
+					className="mt-6 h-48! sm:hidden"
 				/>
 				{isOpen ? (
 					<div className="relative mt-4 rounded-md bg-gray-50 p-4 ring-1 ring-inset ring-gray-200 dark:bg-gray-800 dark:ring-gray-400/20">
@@ -117,7 +117,7 @@ export default function Example() {
 						<div className="absolute right-1.5 top-1.5">
 							<Button
 								variant="ghost"
-								className="!p-1 !text-gray-500 hover:!text-gray-700 dark:!text-gray-500 hover:dark:!text-gray-300"
+								className="p-1! text-gray-500! hover:text-gray-700! dark:text-gray-500! hover:dark:text-gray-300!"
 								onClick={() => setIsOpen(false)}
 								aria-label="Close"
 							>

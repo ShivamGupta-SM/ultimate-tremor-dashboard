@@ -92,7 +92,7 @@ export default function Example() {
 						</div>
 					</div>
 				</div>
-				<Divider className="!my-14" />
+				<Divider className="my-14!" />
 				<div className="grid grid-cols-1 gap-10 md:grid-cols-3">
 					<div>
 						<h2 className="font-semibold text-gray-900 dark:text-gray-50">Workspace settings</h2>
@@ -146,7 +146,7 @@ export default function Example() {
 						</div>
 					</div>
 				</div>
-				<Divider className="!my-14" />
+				<Divider className="my-14!" />
 				<div className="grid grid-cols-1 gap-10 md:grid-cols-3">
 					<div>
 						<h2 className="font-semibold text-gray-900 dark:text-gray-50">Notification settings</h2>
@@ -209,7 +209,7 @@ export default function Example() {
 						</fieldset>
 					</div>
 				</div>
-				<Divider className="!my-14" />
+				<Divider className="my-14!" />
 				<div className="flex items-center justify-end space-x-4">
 					<Button variant="secondary">Go back</Button>
 					<Button type="submit">Save settings</Button>

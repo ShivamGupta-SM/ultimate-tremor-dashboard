@@ -181,12 +181,12 @@ export default function Example() {
 						</li>
 					))}
 				</ul>
-				<div className="absolute inset-x-0 bottom-0 flex justify-center rounded-b-lg bg-gradient-to-t from-white to-transparent dark:from-[#090E1A] py-7">
+				<div className="absolute inset-x-0 bottom-0 flex justify-center rounded-b-lg bg-linear-to-t from-white to-transparent dark:from-[#090E1A] py-7">
 					<Dialog>
 						<DialogTrigger asChild>
 							<Button variant="secondary">Show more</Button>
 						</DialogTrigger>
-						<DialogContent className="!p-0">
+						<DialogContent className="p-0!">
 							<DialogHeader className="px-6 pb-4 pt-6">
 								<Input
 									type="search"

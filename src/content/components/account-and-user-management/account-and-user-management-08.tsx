@@ -124,7 +124,7 @@ export default function Example() {
 							<Button className="text-base sm:text-sm">Invite</Button>
 						</div>
 					</form>
-					<Divider className="!my-10" />
+					<Divider className="my-10!" />
 					<Tabs defaultValue="tab1" className="mt-8">
 						<TabsList variant="line">
 							<TabsTrigger value="tab1">Existing users</TabsTrigger>

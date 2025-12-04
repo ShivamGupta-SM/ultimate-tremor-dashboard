@@ -124,8 +124,8 @@ export function Filterbar({
 		setSelectedCategories(tempSelectedCategories)
 	}
 	return (
-		<div className="flex w-full justify-between">
-			<div className="w-full sm:flex sm:items-center sm:gap-2">
+		<div className="flex w-full flex-col gap-3 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
+			<div className="flex w-full flex-col gap-2 sm:flex-row sm:items-center sm:gap-2">
 				<DateRangePicker
 					value={selectedDates}
 					onChange={onDatesChange}
@@ -143,7 +143,7 @@ export function Filterbar({
 							onPeriodChange(value as PeriodValue)
 						}}
 					>
-						<SelectTrigger className="mt-2 w-full sm:mt-0 sm:w-fit">
+						<SelectTrigger className="w-full sm:w-fit">
 							<SelectValue />
 						</SelectTrigger>
 						<SelectContent>
@@ -159,17 +159,17 @@ export function Filterbar({
 						</SelectContent>
 					</Select>
 				) : (
-					<div className="mt-2 h-9 w-full animate-pulse rounded-md bg-gray-100 sm:mt-0 sm:w-[160px] dark:bg-gray-800" />
+					<div className="h-9 w-full animate-pulse rounded-md bg-gray-100 sm:w-40 dark:bg-gray-800" />
 				)}
 			</div>
 			<Dialog>
 				<DialogTrigger asChild>
-					<Button variant="secondary" className="hidden gap-2 px-2 py-1 sm:flex">
+					<Button variant="secondary" className="flex w-full gap-2 px-2 py-1 sm:w-fit">
 						<RiSettings5Line className="-ml-0.5 size-4 shrink-0" aria-hidden="true" />
 						<span>Edit</span>
 					</Button>
 				</DialogTrigger>
-				<DialogContent className="max-w-5xl">
+				<DialogContent className="max-h-[90vh] w-[95vw] max-w-5xl overflow-hidden sm:max-h-[85vh]">
 					<DialogHeader>
 						<DialogTitle>Customise overview charts</DialogTitle>
 						<DialogDescription className="sr-only">
@@ -178,7 +178,7 @@ export function Filterbar({
 					</DialogHeader>
 					<div
 						className={cx(
-							"mt-8 grid max-h-[70vh] grid-cols-1 gap-4 overflow-y-scroll sm:grid-cols-1 md:grid-cols-2 xl:grid-cols-3"
+							"mt-4 grid max-h-[60vh] grid-cols-1 gap-3 overflow-y-auto sm:mt-8 sm:max-h-[60vh] sm:grid-cols-2 sm:gap-4 xl:grid-cols-3"
 						)}
 					>
 						{categories.map((category) => {

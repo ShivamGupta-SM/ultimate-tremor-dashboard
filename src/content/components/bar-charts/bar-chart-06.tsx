@@ -212,7 +212,7 @@ export default function Example() {
 					showLegend={false}
 					valueFormatter={valueFormatter}
 					yAxisWidth={50}
-					className="mt-10 hidden !h-72 sm:block"
+					className="mt-10 hidden h-72! sm:block"
 				/>
 				<BarChart
 					data={formattedData}
@@ -222,7 +222,7 @@ export default function Example() {
 					valueFormatter={valueFormatter}
 					showYAxis={false}
 					startEndOnly={true}
-					className="mt-6 !h-56 sm:hidden"
+					className="mt-6 h-56! sm:hidden"
 				/>
 			</div>
 		</div>

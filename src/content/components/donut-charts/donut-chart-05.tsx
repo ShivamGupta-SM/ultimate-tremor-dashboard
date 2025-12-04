@@ -106,7 +106,7 @@ const currencyFormatter = (number: number) => {
 export default function Example() {
 	return (
 		<div className="obfuscate">
-			<Card className="overflow-hidden !p-0 sm:mx-auto sm:max-w-lg">
+			<Card className="overflow-hidden p-0! sm:mx-auto sm:max-w-lg">
 				<div className="px-6 pt-6">
 					<h3 className="text-sm font-medium text-gray-900 dark:text-gray-50">Asset allocation</h3>
 					<p className="mt-1 text-sm/6 text-gray-500 dark:text-gray-500">

@@ -638,7 +638,7 @@ const FilterScroll = React.forwardRef(({ children }: React.PropsWithChildren, fo
 			</div>
 
 			<div
-				className="pointer-events-none absolute bottom-0 left-0 h-16 w-full bg-gradient-to-t from-white"
+				className="pointer-events-none absolute bottom-0 left-0 h-16 w-full bg-linear-to-t from-white"
 				style={{ opacity: 1 - scrollProgress ** 2 }}
 			/>
 		</>
@@ -674,13 +674,13 @@ export default function Example() {
 				Analyze and understand your web traffic.
 			</p>
 			<Tabs value={selectedIndex} onValueChange={handleIndexChange}>
-				<Card className="mt-8 overflow-hidden !p-0">
-					<TabsList defaultValue="tab1" className="!h-24 !bg-gray-50 dark:!bg-[#090E1A]">
+				<Card className="mt-8 overflow-hidden p-0!">
+					<TabsList defaultValue="tab1" className="h-24! bg-gray-50! dark:bg-[#090E1A]!">
 						{summary.map((tab) => (
 							<React.Fragment key={tab.name}>
 								<TabsTrigger
 									value={tab.name}
-									className="!py-4 !pl-5 !pr-12 text-left data-[state=active]:bg-white dark:data-[state=active]:bg-[#090E1A]"
+									className="py-4! pl-5! pr-12! text-left data-[state=active]:bg-white dark:data-[state=active]:bg-[#090E1A]"
 								>
 									<span className="block font-normal text-gray-500 dark:text-gray-500">
 										{tab.name}
@@ -707,7 +707,7 @@ export default function Example() {
 									showLegend={false}
 									yAxisWidth={45}
 									fill="solid"
-									className="hidden !h-96 sm:block"
+									className="hidden h-96! sm:block"
 								/>
 								<AreaChart
 									data={data}
@@ -718,7 +718,7 @@ export default function Example() {
 									showYAxis={false}
 									startEndOnly={true}
 									fill="solid"
-									className="!h-72 sm:hidden"
+									className="h-72! sm:hidden"
 								/>
 							</TabsContent>
 						))}
@@ -744,10 +744,10 @@ export default function Example() {
 								valueFormatter={valueFormatter}
 								className="mt-4"
 							/>
-							<div className="absolute inset-x-0 bottom-0 flex justify-center rounded-b-lg bg-gradient-to-t from-white to-transparent py-7 dark:from-gray-950">
+							<div className="absolute inset-x-0 bottom-0 flex justify-center rounded-b-lg bg-linear-to-t from-white to-transparent py-7 dark:from-gray-950">
 								<Button
 									variant="secondary"
-									className="!gap-1.5 !rounded-full !px-2.5 !py-1.5 !text-xs"
+									className="gap-1!.5 rounded-full! px-2!.5 py-1!.5 text-xs!"
 									onClick={() =>
 										setDialog({
 											open: true,
@@ -764,7 +764,7 @@ export default function Example() {
 			</div>
 
 			<Dialog open={dialog.open} onOpenChange={(open) => setDialog({ ...dialog, open })}>
-				<DialogContent className="!p-0">
+				<DialogContent className="p-0!">
 					<DialogHeader className="border-b border-gray-200 px-6 pb-4 pt-6 dark:border-gray-900">
 						<DialogTitle className="flex items-center justify-between">
 							<p className="text-base font-medium text-gray-900 dark:text-gray-50">Pages</p>

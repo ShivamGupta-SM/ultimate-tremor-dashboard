@@ -355,7 +355,7 @@ export default function Example() {
 			</div>
 			<Divider className="my-5" />
 			<div className="flex items-center gap-3">
-				<Badge variant="success" className="!rounded-full">
+				<Badge variant="success" className="rounded-full!">
 					Active
 				</Badge>
 				<span className="h-6 w-px bg-gray-200 dark:bg-gray-800" aria-hidden="true" />

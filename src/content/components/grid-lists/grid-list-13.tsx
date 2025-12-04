@@ -140,7 +140,7 @@ function getStatusColor(status: Status) {
 export default function Example() {
 	return (
 		<div className="obfuscate">
-			<Card className="!p-0">
+			<Card className="p-0!">
 				<div className="p-6">
 					<h3 className="text-lg font-semibold text-gray-900 dark:text-gray-50">Orders</h3>
 					<p className="text-sm text-gray-500 dark:text-gray-500">Check status of recent orders</p>
@@ -166,7 +166,7 @@ export default function Example() {
 								className="space-y-4 px-6 pb-6 pt-6"
 							>
 								{category.orders.map((order) => (
-									<Card key={order.item} asChild className="!p-2 dark:border-gray-800">
+									<Card key={order.item} asChild className="p-2! dark:border-gray-800">
 										<li>
 											<div className="rounded-md border border-gray-200 bg-gray-50 p-4 dark:border-gray-800 dark:bg-gray-900">
 												<div className="flex items-center justify-between space-x-4 sm:justify-start sm:space-x-2">

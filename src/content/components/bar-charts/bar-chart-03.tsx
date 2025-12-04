@@ -122,7 +122,7 @@ export default function Example() {
 					showLegend={false}
 					valueFormatter={valueFormatter}
 					yAxisWidth={50}
-					className="mt-8 hidden !h-56 sm:block"
+					className="mt-8 hidden h-56! sm:block"
 				/>
 				<BarChart
 					data={data}
@@ -132,7 +132,7 @@ export default function Example() {
 					showLegend={false}
 					valueFormatter={valueFormatter}
 					showYAxis={false}
-					className="mt-8 !h-48 sm:hidden"
+					className="mt-8 h-48! sm:hidden"
 				/>
 			</Card>
 		</div>

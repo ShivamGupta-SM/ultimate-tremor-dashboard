@@ -92,7 +92,7 @@ export default function Employees() {
 					Welcome to Fragment
 				</h1>
 				<form className="mx-auto mt-20 max-w-xl">
-					<Card className="!p-0">
+					<Card className="p-0!">
 						<div className="px-6 pt-6">
 							<h3 className="text-base font-semibold text-gray-900 dark:text-gray-50">
 								Let's start with a few questions
@@ -101,19 +101,19 @@ export default function Employees() {
 								Your answers will help us tailor the onboarding just for you
 							</p>
 						</div>
-						<Divider className="[&>div]:dark:!bg-gray-900" />
+						<Divider className="[&>div]:dark:bg-gray-900!" />
 						<div className="space-y-10 px-6 pb-6">
 							<fieldset className="space-y-3">
 								<legend className="text-sm font-medium text-gray-900 dark:text-gray-50">
 									Select your job title
 								</legend>
-								<RadioCardGroup defaultValue={roles[2].value} className="!flex !flex-wrap !gap-3">
+								<RadioCardGroup defaultValue={roles[2].value} className="flex! flex-wrap! gap-3!">
 									{roles.map((item) => (
 										<RadioCardItem
 											value={item.value}
 											key={item.value}
 											className={cx(
-												"!w-fit !px-2.5 !py-2 text-sm text-gray-900 dark:text-gray-50",
+												"w-fit! px-2!.5 py-2! text-sm text-gray-900 dark:text-gray-50",
 												"data-[state=checked]:bg-blue-500 data-[state=checked]:text-white data-[state=checked]:dark:bg-blue-500 data-[state=checked]:dark:text-white"
 											)}
 										>
@@ -128,14 +128,14 @@ export default function Employees() {
 								</legend>
 								<RadioCardGroup
 									defaultValue={industry[0].value}
-									className="!flex !flex-wrap !gap-3"
+									className="flex! flex-wrap! gap-3!"
 								>
 									{industry.map((item) => (
 										<RadioCardItem
 											value={item.value}
 											key={item.value}
 											className={cx(
-												"!w-fit !px-2.5 !py-2 text-sm text-gray-900 dark:text-gray-50",
+												"w-fit! px-2!.5 py-2! text-sm text-gray-900 dark:text-gray-50",
 												"data-[state=checked]:bg-blue-500 data-[state=checked]:text-white data-[state=checked]:dark:bg-blue-500 data-[state=checked]:dark:text-white"
 											)}
 										>
@@ -148,13 +148,13 @@ export default function Employees() {
 								<legend className="text-sm font-medium text-gray-900 dark:text-gray-50">
 									How many emails do you send per month?
 								</legend>
-								<RadioCardGroup defaultValue={emails[3].value} className="!flex !flex-wrap !gap-3">
+								<RadioCardGroup defaultValue={emails[3].value} className="flex! flex-wrap! gap-3!">
 									{emails.map((item) => (
 										<RadioCardItem
 											value={item.value}
 											key={item.value}
 											className={cx(
-												"!w-fit !px-2.5 !py-2 text-sm text-gray-900 dark:text-gray-50",
+												"w-fit! px-2!.5 py-2! text-sm text-gray-900 dark:text-gray-50",
 												"data-[state=checked]:bg-blue-500 data-[state=checked]:text-white data-[state=checked]:dark:bg-blue-500 data-[state=checked]:dark:text-white"
 											)}
 										>

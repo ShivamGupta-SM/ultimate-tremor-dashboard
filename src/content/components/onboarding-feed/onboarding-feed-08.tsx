@@ -56,7 +56,7 @@ export default function Example() {
 	return (
 		<div className="obfuscate">
 			<div className="sm:mx-auto sm:max-w-xl">
-				<Card className="overflow-hidden !p-0">
+				<Card className="overflow-hidden p-0!">
 					<div className="flex flex-col justify-between space-y-10 border-b border-gray-200 bg-gray-50 px-6 pb-4 pt-6 dark:border-gray-900 dark:bg-[#090E1A]">
 						<div>
 							<h3 className="font-medium text-gray-900 dark:text-gray-50">Workspace setup</h3>

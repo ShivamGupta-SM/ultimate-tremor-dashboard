@@ -34,7 +34,7 @@ export default function Example() {
 		<div className="obfuscate">
 			<dl className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
 				{data.map((item) => (
-					<Card key={item.name} className="!p-0">
+					<Card key={item.name} className="p-0!">
 						<div className="px-4 py-4">
 							<dd className="flex items-start justify-between space-x-2">
 								<span className="truncate text-sm text-gray-500 dark:text-gray-500">

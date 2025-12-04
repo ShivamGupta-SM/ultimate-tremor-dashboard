@@ -2,13 +2,16 @@
 import {
 	RiBarChartBoxLine,
 	RiBox3Line,
+	RiBuilding2Line,
 	RiCustomerService2Line,
 	RiExchangeDollarLine,
 	RiFileListLine,
 	RiFlowChart,
+	RiGroupLine,
 	RiHistoryLine,
 	RiHome2Line,
 	RiInboxLine,
+	RiKeyLine,
 	RiLineChartLine,
 	RiLinkM,
 	RiListCheck,
@@ -17,9 +20,12 @@ import {
 	RiRadarLine,
 	RiSettings5Line,
 	RiShieldCheckLine,
+	RiShieldUserLine,
 	RiShoppingCartLine,
+	RiSmartphoneLine,
 	RiTeamLine,
 	RiTruckLine,
+	RiUserLine,
 	RiUserSettingsLine,
 	RiWalletLine,
 } from "@remixicon/react"
@@ -96,9 +102,24 @@ const navigation: NavSection[] = [
 		],
 	},
 	{
+		label: "Organization",
+		items: [
+			{
+				name: "Organizations",
+				href: siteConfig.baseLinks.organization.list,
+				icon: RiBuilding2Line,
+			},
+			{ name: "Members", href: siteConfig.baseLinks.organization.members, icon: RiGroupLine },
+		],
+	},
+	{
 		label: "Settings",
 		items: [
 			{ name: "General", href: siteConfig.baseLinks.settings.general, icon: RiSettings5Line },
+			{ name: "Account", href: siteConfig.baseLinks.settings.account, icon: RiUserLine },
+			{ name: "Security", href: siteConfig.baseLinks.settings.security, icon: RiShieldUserLine },
+			{ name: "Sessions", href: siteConfig.baseLinks.settings.sessions, icon: RiSmartphoneLine },
+			{ name: "API Keys", href: siteConfig.baseLinks.settings.apiKeys, icon: RiKeyLine },
 			{ name: "Billing", href: siteConfig.baseLinks.settings.billing, icon: RiWalletLine },
 			{ name: "Users", href: siteConfig.baseLinks.settings.users, icon: RiUserSettingsLine },
 			{ name: "Audit Log", href: siteConfig.baseLinks.settings.audit, icon: RiHistoryLine },
@@ -141,7 +162,7 @@ export function Sidebar() {
 		<>
 			{/* sidebar (lg+) */}
 			<nav className="hidden lg:fixed lg:inset-y-0 lg:z-50 lg:flex lg:w-72 lg:flex-col">
-				<aside className="flex grow flex-col gap-y-4 overflow-y-auto border-r border-gray-200 bg-white p-4 dark:border-gray-800 dark:bg-gray-950">
+				<aside className="flex grow flex-col gap-y-4 overflow-y-auto border-r border-gray-200 bg-white p-4 scrollbar-hide dark:border-gray-800 dark:bg-gray-950">
 					<WorkspacesDropdownDesktop />
 					<nav aria-label="core navigation links" className="flex flex-1 flex-col space-y-6">
 						{navigation.map((section) => (

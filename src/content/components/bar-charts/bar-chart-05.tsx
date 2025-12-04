@@ -330,7 +330,7 @@ export default function Example() {
 								showLegend={false}
 								showYAxis={false}
 								startEndOnly={true}
-								className="mt-8 !h-48"
+								className="mt-8 h-48!"
 							/>
 							<ul className="mt-2 divide-y divide-gray-200 text-sm text-gray-500 dark:divide-gray-800 dark:text-gray-500">
 								{region.details.map((item) => (

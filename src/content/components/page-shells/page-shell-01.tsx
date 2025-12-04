@@ -62,22 +62,22 @@ export default function Example() {
 						</TabsList>
 						<TabsContent value="1" className="mt-4">
 							<div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-								<Card className="!h-36 !p-2">
+								<Card className="h-36! p-2!">
 									<ContentPlaceholder />
 								</Card>
-								<Card className="!h-36 !p-2">
+								<Card className="h-36! p-2!">
 									<ContentPlaceholder />
 								</Card>
-								<Card className="!h-36 !p-2">
+								<Card className="h-36! p-2!">
 									<ContentPlaceholder />
 								</Card>
-								<Card className="!h-36 !p-2">
+								<Card className="h-36! p-2!">
 									<ContentPlaceholder />
 								</Card>
 							</div>
 						</TabsContent>
 						<TabsContent value="2" className="mt-4">
-							<Card className="!h-72 p-2">
+							<Card className="h-72! p-2">
 								<ContentPlaceholder />
 							</Card>
 						</TabsContent>

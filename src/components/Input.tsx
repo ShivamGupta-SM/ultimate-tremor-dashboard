@@ -1,4 +1,5 @@
-// Tremor Input [v1.0.5]
+// Tremor Input [v1.1.0]
+// Improvements: aria-invalid support, aria-describedby for errors, JSDoc documentation
 
 import { RiEyeFill, RiEyeOffFill, RiSearchLine } from "@remixicon/react"
 import React from "react"
@@ -9,7 +10,7 @@ import { cx, focusInput, focusRing, hasErrorInput } from "@/lib/utils"
 const inputStyles = tv({
 	base: [
 		// base
-		"relative block w-full appearance-none rounded-md border px-2.5 py-2 shadow-sm outline-none transition sm:text-sm",
+		"relative block w-full appearance-none rounded-md border px-2.5 py-2 shadow-xs outline-none transition sm:text-sm",
 		// border color
 		"border-gray-300 dark:border-gray-800",
 		// text color
@@ -30,8 +31,9 @@ const inputStyles = tv({
 		],
 		// focus
 		focusInput,
-		// invalid (optional)
-		// "aria-[invalid=true]:dark:ring-red-400/20 aria-[invalid=true]:ring-2 aria-[invalid=true]:ring-red-200 aria-[invalid=true]:border-red-500 invalid:ring-2 invalid:ring-red-200 invalid:border-red-500"
+		// aria-invalid styling for accessibility
+		"aria-[invalid=true]:border-red-500 aria-[invalid=true]:ring-2 aria-[invalid=true]:ring-red-200",
+		"aria-[invalid=true]:dark:border-red-500 aria-[invalid=true]:dark:ring-red-400/20",
 		// remove search cancel button (optional)
 		"[&::-webkit-search-cancel-button]:hidden [&::-webkit-search-decoration]:hidden",
 	],
@@ -47,15 +49,55 @@ const inputStyles = tv({
 	},
 })
 
+/**
+ * Props for the Input component
+ */
 interface InputProps
 	extends React.InputHTMLAttributes<HTMLInputElement>,
 		VariantProps<typeof inputStyles> {
+	/** Additional class name for the input element itself */
 	inputClassName?: string
+	/** ID of the error message element for aria-describedby */
+	errorId?: string
 }
 
+/**
+ * Input - A versatile input component with built-in password toggle and search icon
+ *
+ * @example
+ * // Basic usage
+ * <Input placeholder="Enter your name" />
+ *
+ * @example
+ * // Password input with visibility toggle
+ * <Input type="password" placeholder="Enter password" />
+ *
+ * @example
+ * // Search input with icon
+ * <Input type="search" placeholder="Search..." />
+ *
+ * @example
+ * // With error state and accessibility
+ * <Input
+ *   hasError
+ *   errorId="email-error"
+ *   aria-invalid={true}
+ *   aria-describedby="email-error"
+ * />
+ * <span id="email-error">Please enter a valid email</span>
+ */
 const Input = React.forwardRef<HTMLInputElement, InputProps>(
 	(
-		{ className, inputClassName, hasError, enableStepper = true, type, ...props }: InputProps,
+		{
+			className,
+			inputClassName,
+			hasError,
+			enableStepper = true,
+			type,
+			errorId,
+			id,
+			...props
+		}: InputProps,
 		forwardedRef
 	) => {
 		const [typeState, setTypeState] = React.useState(type)
@@ -63,11 +105,19 @@ const Input = React.forwardRef<HTMLInputElement, InputProps>(
 		const isPassword = type === "password"
 		const isSearch = type === "search"
 
+		// Only generate ID for password inputs that need aria-controls
+		// This avoids hydration mismatches for non-password inputs
+		const generatedId = React.useId()
+		const inputId = isPassword ? id || `input-${generatedId}` : id
+
 		return (
 			<div className={cx("relative w-full", className)} tremor-id="tremor-raw">
 				<input
 					ref={forwardedRef}
+					id={inputId}
 					type={isPassword ? typeState : type}
+					aria-invalid={hasError || undefined}
+					aria-describedby={errorId}
 					className={cx(
 						inputStyles({ hasError, enableStepper }),
 						{
@@ -95,7 +145,8 @@ const Input = React.forwardRef<HTMLInputElement, InputProps>(
 						className={cx("absolute bottom-0 right-0 flex h-full items-center justify-center px-3")}
 					>
 						<button
-							aria-label="Change password visibility"
+							aria-label={typeState === "password" ? "Show password" : "Hide password"}
+							aria-controls={inputId}
 							className={cx(
 								// base
 								"h-fit w-fit rounded-sm outline-none transition-all",

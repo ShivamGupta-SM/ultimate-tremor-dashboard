@@ -384,25 +384,25 @@ export default function Example() {
 				<span className="text-sm text-gray-500 dark:text-gray-500">Checking every 3 minutes</span>
 			</div>
 			<div className="mt-10 flex flex-wrap items-center gap-1">
-				<Button variant="ghost" className="!text-gray-500 dark:!text-gray-500" asChild>
+				<Button variant="ghost" className="text-gray-500! dark:text-gray-500!" asChild>
 					<a href="#" className="flex items-center gap-2">
 						<RiSendPlane2Line className="size-5 shrink-0" aria-hidden="true" />
 						Send test alert
 					</a>
 				</Button>
-				<Button variant="ghost" disabled={true} className="!text-gray-500 dark:!text-gray-500">
+				<Button variant="ghost" disabled={true} className="text-gray-500! dark:text-gray-500!">
 					<a href="#" className="flex items-center gap-2">
 						<RiShieldLine className="size-5 shrink-0" aria-hidden="true" />
 						Incidents
 					</a>
 				</Button>
-				<Button variant="ghost" className="!text-gray-500 dark:!text-gray-500" asChild>
+				<Button variant="ghost" className="text-gray-500! dark:text-gray-500!" asChild>
 					<a href="#" className="flex items-center gap-2">
 						<RiPauseLargeLine className="size-5 shrink-0" aria-hidden="true" />
 						Pause
 					</a>
 				</Button>
-				<Button variant="ghost" className="!text-gray-500 dark:!text-gray-500" asChild>
+				<Button variant="ghost" className="text-gray-500! dark:text-gray-500!" asChild>
 					<a href="#" className="flex items-center gap-2">
 						<RiSettings3Line className="size-5 shrink-0" aria-hidden="true" />
 						Configure
@@ -419,11 +419,11 @@ export default function Example() {
 					</Card>
 				))}
 			</dl>
-			<Card className="mt-6 !p-0">
+			<Card className="mt-6 p-0!">
 				<div className="px-6 py-3">
 					<h1 className="text-base font-medium text-gray-900 dark:text-gray-50">Response times</h1>
 				</div>
-				<Divider className="!my-0 [&>div]:dark:!bg-gray-900" />
+				<Divider className="my-0! [&>div]:dark:bg-gray-900!" />
 				<div className="rounded-b-lg px-6 pb-6 pt-6">
 					<div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
 						<div>
@@ -434,7 +434,7 @@ export default function Example() {
 								name="region"
 								id="region"
 								defaultValue="europe"
-								className="!w-full !py-1.5 sm:!w-fit"
+								className="w-full! py-1!.5 sm:w-fit!"
 							>
 								<option value="north-america">North America</option>
 								<option value="europe">Europe</option>

@@ -185,7 +185,7 @@ export function Notifications() {
 							<div className="relative">
 								<NotificationList showAll />
 								<div
-									className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-b from-transparent to-white dark:to-gray-950"
+									className="absolute inset-x-0 bottom-0 h-20 bg-linear-to-b from-transparent to-white dark:to-gray-950"
 									aria-hidden="true"
 								/>
 							</div>

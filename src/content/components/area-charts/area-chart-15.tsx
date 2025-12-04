@@ -156,7 +156,7 @@ export default function Example() {
 					yAxisWidth={52}
 					valueFormatter={currencyFormatter}
 					fill="solid"
-					className="mt-10 hidden !h-72 sm:block"
+					className="mt-10 hidden h-72! sm:block"
 				/>
 				<AreaChart
 					data={data}
@@ -168,7 +168,7 @@ export default function Example() {
 					startEndOnly={true}
 					valueFormatter={currencyFormatter}
 					fill="solid"
-					className="mt-6 !h-72 sm:hidden"
+					className="mt-6 h-72! sm:hidden"
 				/>
 			</div>
 		</div>

@@ -1,8 +1,2 @@
-import "@tanstack/react-table"
-
-declare module "@tanstack/react-table" {
-	interface ColumnMeta<_TData extends RowData, _TValue> {
-		className?: string
-		displayName: string
-	}
-}
+// Module augmentation is centralized in src/components/ui/data-table/TanstackTable.d.ts
+export {}

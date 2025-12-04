@@ -782,3 +782,14 @@
     --color-sidebar: var(--color-gray-925);
   }
 }
+
+/* ============================================
+ * Scrollbar Utilities
+ * ============================================ */
+@utility scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}

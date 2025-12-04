@@ -170,13 +170,13 @@ export default function Example() {
 									<div className="mt-3 flex items-center space-x-2 md:mt-0">
 										<Button
 											variant="secondary"
-											className="w-full !text-blue-500 hover:!text-blue-600 dark:!text-blue-500 hover:dark:!text-blue-600 md:w-44"
+											className="w-full text-blue-500! hover:text-blue-600! dark:text-blue-500! hover:dark:text-blue-600! md:w-44"
 										>
 											Resend invite
 										</Button>
 										<Button variant="ghost">
 											<RiDeleteBin7Line
-												className="size-5 shrink-0 !text-gray-500 hover:!text-gray-700 dark:!text-gray-500 hover:dark:!text-gray-300"
+												className="size-5 shrink-0 text-gray-500! hover:text-gray-700! dark:text-gray-500! hover:dark:text-gray-300!"
 												aria-hidden="true"
 											/>
 										</Button>

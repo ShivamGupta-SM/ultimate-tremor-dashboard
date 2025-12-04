@@ -46,7 +46,7 @@ export default function Example() {
 							category="name"
 							valueFormatter={currencyFormatter}
 							showTooltip={false}
-							className="!h-20 !w-20"
+							className="h-20! w-20!"
 							showLabel={false}
 							colors={["blue", "violet", "fuchsia"]}
 						/>

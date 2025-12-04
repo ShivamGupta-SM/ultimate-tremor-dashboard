@@ -130,7 +130,7 @@ export default function Example() {
 					showLegend={false}
 					showYAxis={false}
 					valueFormatter={currencyFormatter}
-					className="mt-5 hidden !h-44 sm:block"
+					className="mt-5 hidden h-44! sm:block"
 				/>
 				<LineChart
 					data={data}
@@ -141,7 +141,7 @@ export default function Example() {
 					startEndOnly={true}
 					showYAxis={false}
 					valueFormatter={currencyFormatter}
-					className="mt-5 !h-44 sm:hidden"
+					className="mt-5 h-44! sm:hidden"
 				/>
 				<ul className="mt-4 w-full divide-y divide-gray-200 truncate text-sm text-gray-500 dark:divide-gray-800 dark:text-gray-500">
 					{summary.map((item) => (

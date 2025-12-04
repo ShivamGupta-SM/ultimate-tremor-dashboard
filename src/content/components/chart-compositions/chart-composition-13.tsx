@@ -226,14 +226,14 @@ export default function Example() {
 			<p className="mt-1 text-sm/6 text-gray-500 dark:text-gray-500">
 				Get insights with our advanced AI-powered analytics.
 			</p>
-			<Card className="mt-6 overflow-hidden !p-0">
+			<Card className="mt-6 overflow-hidden p-0!">
 				<Tabs defaultValue={stats[0].name}>
-					<TabsList className="grid grid-cols-1 !gap-px !bg-gray-200 dark:!bg-gray-900 sm:!grid-cols-2 lg:!grid-cols-4">
+					<TabsList className="grid grid-cols-1 gap-px! bg-gray-200! dark:bg-gray-900! sm:grid-cols-2! lg:grid-cols-4!">
 						{stats.map((item) => (
 							<TabsTrigger
 								key={item.name}
 								value={item.name}
-								className="xl:!px-8 group flex !w-full !items-center !justify-start gap-4 !border-b !border-gray-200 !bg-white !px-4 !py-3 !text-left hover:!border-gray-200 data-[state=active]:!border-gray-200 dark:!border-gray-900 dark:!bg-[#090E1A] hover:dark:!border-gray-900 data-[state=active]:dark:!border-gray-900 sm:!px-6 sm:!py-6"
+								className="xl:px-8! group flex w-full! items-center! justify-start! gap-4 border-b! border-gray-200! bg-white! px-4! py-3! text-left! hover:border-gray-200! data-[state=active]:border-gray-200! dark:border-gray-900! dark:bg-[#090E1A]! hover:dark:border-gray-900! data-[state=active]:dark:border-gray-900! sm:px-6! sm:py-6!"
 							>
 								<span
 									className={cx(

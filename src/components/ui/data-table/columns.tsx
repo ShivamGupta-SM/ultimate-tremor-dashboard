@@ -95,7 +95,7 @@ export const columns = [
 								})}
 							</>
 						) : (
-							<Badge className="px-1.5 py-0.5" variant="success">
+							<Badge variant="success" size="sm">
 								Active
 							</Badge>
 						)}

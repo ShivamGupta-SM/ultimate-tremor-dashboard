@@ -28,7 +28,7 @@ const data = [
 export default function Example() {
 	return (
 		<div className="obfuscate">
-			<Card className="overflow-hidden !p-0 sm:mx-auto sm:max-w-lg">
+			<Card className="overflow-hidden p-0! sm:mx-auto sm:max-w-lg">
 				<div className="p-6">
 					<h3 className="text-sm font-medium text-gray-900 dark:text-gray-50">Capacity</h3>
 					<p className="text-sm text-gray-500 dark:text-gray-500">No activity measured yet.</p>

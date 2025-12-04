@@ -1,10 +1,43 @@
-// Tremor RadioGroup [v0.0.2]
+// Tremor RadioGroup [v0.1.0]
+// Improvements: JSDoc documentation, type exports, RadioGroupIndicator export
 
 import * as RadioGroupPrimitives from "@radix-ui/react-radio-group"
 import React from "react"
 
 import { cx, focusRing } from "@/lib/utils"
 
+/**
+ * Props for the RadioGroup component
+ */
+type RadioGroupProps = React.ComponentPropsWithoutRef<typeof RadioGroupPrimitives.Root>
+
+/**
+ * Props for the RadioGroupItem component
+ */
+type RadioGroupItemProps = React.ComponentPropsWithoutRef<typeof RadioGroupPrimitives.Item>
+
+/**
+ * Props for the RadioGroupIndicator component
+ */
+type RadioGroupIndicatorProps = React.ComponentPropsWithoutRef<
+	typeof RadioGroupPrimitives.Indicator
+>
+
+/**
+ * RadioGroup - A set of checkable buttons where only one can be checked at a time
+ *
+ * @example
+ * <RadioGroup defaultValue="option1">
+ *   <div className="flex items-center gap-2">
+ *     <RadioGroupItem value="option1" id="option1" />
+ *     <Label htmlFor="option1">Option 1</Label>
+ *   </div>
+ *   <div className="flex items-center gap-2">
+ *     <RadioGroupItem value="option2" id="option2" />
+ *     <Label htmlFor="option2">Option 2</Label>
+ *   </div>
+ * </RadioGroup>
+ */
 const RadioGroup = React.forwardRef<
 	React.ElementRef<typeof RadioGroupPrimitives.Root>,
 	React.ComponentPropsWithoutRef<typeof RadioGroupPrimitives.Root>
@@ -63,7 +96,7 @@ const RadioGroupItem = React.forwardRef<
 			<div
 				className={cx(
 					// base
-					"flex size-4 shrink-0 items-center justify-center rounded-full border shadow-sm",
+					"flex size-4 shrink-0 items-center justify-center rounded-full border shadow-xs",
 					// border color
 					"border-gray-300 dark:border-gray-800",
 					// background color
@@ -86,4 +119,11 @@ const RadioGroupItem = React.forwardRef<
 
 RadioGroupItem.displayName = "RadioGroupItem"
 
-export { RadioGroup, RadioGroupItem }
+export {
+	RadioGroup,
+	RadioGroupIndicator,
+	RadioGroupItem,
+	type RadioGroupIndicatorProps,
+	type RadioGroupItemProps,
+	type RadioGroupProps,
+}

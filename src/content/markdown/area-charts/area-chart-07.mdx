@@ -79,7 +79,7 @@ function formatChange(
   }
 
   const formattedPercentage = `${percentageChange > 0 ? '+' : ''}${percentageChange.toFixed(1)}%`;
-  const formattedAbsolute = `${absoluteChange! >= 0 ? '+' : '-'}${currencyFormatter(Math.abs(absoluteChange!))}`;
+  const formattedAbsolute = `${absoluteChange >= 0 ? '+' : '-'}${currencyFormatter(Math.abs(absoluteChange))}`;
 
   return `${formattedPercentage} (${formattedAbsolute})`;
 }

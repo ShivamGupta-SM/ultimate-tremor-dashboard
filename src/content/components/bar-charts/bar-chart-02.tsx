@@ -138,7 +138,7 @@ export default function Example() {
 					valueFormatter={valueFormatter}
 					yAxisWidth={50}
 					type="stacked"
-					className="mt-6 hidden !h-56 sm:block"
+					className="mt-6 hidden h-56! sm:block"
 				/>
 				<BarChart
 					data={data}
@@ -149,7 +149,7 @@ export default function Example() {
 					valueFormatter={valueFormatter}
 					showYAxis={false}
 					type="stacked"
-					className="mt-6 !h-48 sm:hidden"
+					className="mt-6 h-48! sm:hidden"
 				/>
 			</Card>
 		</div>

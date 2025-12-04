@@ -435,7 +435,7 @@ const tabs = [
 
 export default function Example() {
 	return (
-		<Card className="!p-0">
+		<Card className="p-0!">
 			<div className="p-6">
 				<h3 className="font-medium text-gray-900 dark:text-gray-50">Requests</h3>
 				<p className="text-sm/6 text-gray-500 dark:text-gray-500">
@@ -501,7 +501,7 @@ export default function Example() {
 								showLegend={false}
 								yAxisWidth={45}
 								valueFormatter={valueFormatter}
-								className="mt-10 hidden !h-72 md:block"
+								className="mt-10 hidden h-72! md:block"
 							/>
 							<BarChart
 								data={tab.data}
@@ -512,7 +512,7 @@ export default function Example() {
 								showLegend={false}
 								showYAxis={false}
 								valueFormatter={valueFormatter}
-								className="mt-6 !h-72 md:hidden"
+								className="mt-6 h-72! md:hidden"
 							/>
 						</TabsContent>
 					))}

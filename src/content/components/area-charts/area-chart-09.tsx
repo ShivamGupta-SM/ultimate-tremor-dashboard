@@ -157,7 +157,7 @@ export default function Example() {
 					showYAxis={false}
 					valueFormatter={currencyFormatter}
 					fill="solid"
-					className="mt-8 hidden !h-48 sm:block"
+					className="mt-8 hidden h-48! sm:block"
 				/>
 				<AreaChart
 					data={data}
@@ -168,7 +168,7 @@ export default function Example() {
 					showYAxis={false}
 					valueFormatter={currencyFormatter}
 					fill="solid"
-					className="mt-8 !h-48 sm:hidden"
+					className="mt-8 h-48! sm:hidden"
 				/>
 
 				<Tabs defaultValue={tabs[0].name} className="mt-6">

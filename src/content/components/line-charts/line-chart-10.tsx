@@ -218,7 +218,7 @@ export default function Example() {
 			<p className="mt-1 text-sm/6 text-gray-500 dark:text-gray-500">
 				Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor.
 			</p>
-			<Divider className="!my-6" />
+			<Divider className="my-6!" />
 			<div className="sm:flex sm:items-center sm:justify-between">
 				<div className="flex items-center space-x-2">
 					<Select>
@@ -264,7 +264,7 @@ export default function Example() {
 							showYAxis={false}
 							showLegend={false}
 							startEndOnly={true}
-							className="mt-4 !h-36"
+							className="mt-4 h-36!"
 						/>
 					</Card>
 				))}

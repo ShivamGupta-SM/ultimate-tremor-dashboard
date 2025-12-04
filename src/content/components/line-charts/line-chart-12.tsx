@@ -1060,7 +1060,7 @@ export default function Example() {
 					categories={["Station Requests", "Tile Requests", "Isoline Requests"]}
 					showYAxis={false}
 					onValueChange={(v) => v}
-					className="mt-4 !h-72"
+					className="mt-4 h-72!"
 				/>
 			</Card>
 		</div>

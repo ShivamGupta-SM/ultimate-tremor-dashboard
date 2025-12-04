@@ -46,7 +46,7 @@ export default function LoginPage() {
 					<div className="absolute right-[9%] top-[9%] size-1 rounded-full bg-gray-100 shadow-inner dark:bg-gray-800" />
 					<div className="absolute bottom-[9%] left-[9%] size-1 rounded-full bg-gray-100 shadow-inner dark:bg-gray-800" />
 					<div className="absolute bottom-[9%] right-[9%] size-1 rounded-full bg-gray-100 shadow-inner dark:bg-gray-800" />
-					<div className="w-fit rounded-lg bg-gradient-to-b from-blue-400 to-blue-600 p-3 shadow-sm shadow-blue-500/50 ring-1 ring-inset ring-white/25">
+					<div className="w-fit rounded-lg bg-linear-to-b from-blue-400 to-blue-600 p-3 shadow-sm shadow-blue-500/50 ring-1 ring-inset ring-white/25">
 						<RiContrast2Line className="size-8 text-white" aria-hidden="true" />
 					</div>
 				</div>
@@ -54,16 +54,22 @@ export default function LoginPage() {
 					Sign in to {siteConfig.name}
 				</h2>
 				<div className="mt-10">
-					<Button asChild className="mt-4 w-full">
-						<a href="#" className="inline-flex items-center gap-2">
-							<RiGoogleFill className="size-5" aria-hidden={true} />
-							Continue with Google
-						</a>
+					<Button className="mt-4 w-full inline-flex items-center gap-2">
+						<RiGoogleFill className="size-5" aria-hidden={true} />
+						Continue with Google
 					</Button>
 				</div>
-				<Button type="button" variant="secondary" className="mt-4 w-full">
-					Continue with Email
+				<Button asChild variant="secondary" className="mt-4 w-full">
+					<Link href={siteConfig.baseLinks.magicLink}>Continue with Email</Link>
 				</Button>
+				<div className="mt-4 text-center">
+					<Link
+						href={siteConfig.baseLinks.forgotPassword}
+						className="text-sm text-gray-500 hover:text-gray-700 dark:hover:text-gray-300"
+					>
+						Forgot your password?
+					</Link>
+				</div>
 				<p className="mt-4 text-xs text-gray-500 dark:text-gray-500">
 					By signing in, you agree to our{" "}
 					<Link
@@ -80,6 +86,15 @@ export default function LoginPage() {
 						privacy policy
 					</Link>
 					.
+				</p>
+				<p className="mt-4 text-center text-sm text-gray-500">
+					Don&apos;t have an account?{" "}
+					<Link
+						href={siteConfig.baseLinks.signup}
+						className="font-medium text-blue-600 hover:text-blue-500 dark:text-blue-400"
+					>
+						Sign up
+					</Link>
 				</p>
 
 				{/* Additional navigation */}

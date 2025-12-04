@@ -144,13 +144,13 @@ const statusColor: Record<Status, string> = {
 export default function Example() {
 	return (
 		<div className="obfuscate">
-			<Card className="!bg-gray-50 p-0 dark:!bg-gray-900">
+			<Card className="bg-gray-50! p-0 dark:bg-gray-900!">
 				<div className="p-6">
 					<h3 className="text-lg font-semibold text-gray-900 dark:text-gray-50">Orders</h3>
 					<p className="text-sm text-gray-500 dark:text-gray-500">Check status of recent orders</p>
 				</div>
 				<Tabs defaultValue={data[0].status}>
-					<TabsList className="!bg-gray-50 !px-6 dark:!bg-gray-900">
+					<TabsList className="bg-gray-50! px-6! dark:bg-gray-900!">
 						{data.map((category) => (
 							<TabsTrigger key={category.status} value={category.status} className="group">
 								<div className="sm:flex sm:items-center sm:space-x-2">

@@ -70,12 +70,17 @@ function formatChange(
 	percentageChange: number | undefined,
 	absoluteChange: number | undefined
 ) {
-	if (!payload || percentageChange === undefined || Number.isNaN(percentageChange)) {
+	if (
+		!payload ||
+		percentageChange === undefined ||
+		absoluteChange === undefined ||
+		Number.isNaN(percentageChange)
+	) {
 		return "--"
 	}
 
 	const formattedPercentage = `${percentageChange > 0 ? "+" : ""}${percentageChange.toFixed(1)}%`
-	const formattedAbsolute = `${absoluteChange! >= 0 ? "+" : "-"}${currencyFormatter(Math.abs(absoluteChange!))}`
+	const formattedAbsolute = `${absoluteChange >= 0 ? "+" : "-"}${currencyFormatter(Math.abs(absoluteChange))}`
 
 	return `${formattedPercentage} (${formattedAbsolute})`
 }
@@ -133,7 +138,7 @@ export default function Example() {
 					startEndOnly={true}
 					valueFormatter={currencyFormatter}
 					fill="solid"
-					className="-mb-2 mt-8 !h-48"
+					className="-mb-2 mt-8 h-48!"
 					tooltipCallback={(props) => {
 						if (props.active) {
 							setDatas((prev) => {

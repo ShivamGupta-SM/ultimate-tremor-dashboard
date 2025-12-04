@@ -318,14 +318,14 @@ export default function Example() {
 			<p className="mt-1 text-sm text-gray-500 dark:text-gray-500">
 				Analyze and understand your web traffic.
 			</p>
-			<Card className="mt-8 overflow-hidden !p-0">
+			<Card className="mt-8 overflow-hidden p-0!">
 				<Tabs defaultValue={summary[0].name}>
-					<TabsList defaultValue="tab1" className="!h-24 !bg-gray-50 dark:!bg-[#090E1A]">
+					<TabsList defaultValue="tab1" className="h-24! bg-gray-50! dark:bg-[#090E1A]!">
 						{summary.map((tab) => (
 							<React.Fragment key={tab.name}>
 								<TabsTrigger
 									value={tab.name}
-									className="!py-4 !pl-5 !pr-12 text-left data-[state=active]:bg-white dark:data-[state=active]:bg-[#090E1A]"
+									className="py-4! pl-5! pr-12! text-left data-[state=active]:bg-white dark:data-[state=active]:bg-[#090E1A]"
 								>
 									<span className="block font-normal text-gray-500 dark:text-gray-500">
 										{tab.name}
@@ -351,7 +351,7 @@ export default function Example() {
 								fill="solid"
 								showLegend={false}
 								yAxisWidth={50}
-								className="hidden !h-96 sm:block"
+								className="hidden h-96! sm:block"
 							/>
 							<AreaChart
 								data={data}
@@ -362,7 +362,7 @@ export default function Example() {
 								showLegend={false}
 								showYAxis={false}
 								startEndOnly={true}
-								className="!h-72 sm:hidden"
+								className="h-72! sm:hidden"
 							/>
 						</TabsContent>
 					))}

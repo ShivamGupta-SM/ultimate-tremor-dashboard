@@ -193,18 +193,18 @@ export default function General() {
 							</h2>
 							<p className="mt-1 text-sm leading-6 text-gray-500">
 								Manage general workspace. Contact system admin for more information.{" "}
-								<a
-									href="#"
+								<button
+									type="button"
 									className="inline-flex items-center gap-1 text-indigo-600 hover:underline hover:underline-offset-4 dark:text-indigo-400"
 								>
 									Learn more
 									<RiExternalLinkLine className="size-4 shrink-0" aria-hidden="true" />
-								</a>
+								</button>
 							</p>
 						</div>
 						<div className="space-y-6 md:col-span-2">
 							<Card className="p-4">
-								<div className="flex items-start justify-between gap-10">
+								<div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between sm:gap-10">
 									<div>
 										<h4 className="text-sm font-medium text-gray-900 dark:text-gray-50">
 											Leave workspace
@@ -214,13 +214,13 @@ export default function General() {
 											will remain.
 										</p>
 									</div>
-									<Button variant="secondary" className="text-red-600 dark:text-red-500">
+									<Button variant="secondary" className="w-full text-red-600 sm:w-auto dark:text-red-500">
 										Leave
 									</Button>
 								</div>
 							</Card>
 							<Card className="overflow-hidden p-0">
-								<div className="flex items-start justify-between gap-10 p-4">
+								<div className="flex flex-col gap-4 p-4 sm:flex-row sm:items-start sm:justify-between sm:gap-10">
 									<div>
 										<h4 className="text-sm font-medium text-gray-400 dark:text-gray-600">
 											Delete workspace
@@ -233,7 +233,7 @@ export default function General() {
 									<Button
 										variant="secondary"
 										disabled
-										className="whitespace-nowrap text-red-600 disabled:text-red-300 disabled:opacity-50 dark:text-red-500 dark:disabled:text-red-700"
+										className="w-full whitespace-nowrap text-red-600 disabled:text-red-300 disabled:opacity-50 sm:w-auto dark:text-red-500 dark:disabled:text-red-700"
 									>
 										Delete workspace
 									</Button>

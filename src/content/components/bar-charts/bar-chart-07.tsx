@@ -143,7 +143,7 @@ export default function Example() {
 				<CountUp start={values.start} end={values.end} duration={0.6} />
 			</p>
 			<BarChart
-				className="mt-6 hidden !h-80 sm:block"
+				className="mt-6 hidden h-80! sm:block"
 				data={data}
 				index="date"
 				categories={categories}
@@ -153,7 +153,7 @@ export default function Example() {
 				onValueChange={(value) => onValueChangeHandler(value as ValueChangeHandler)}
 			/>
 			<BarChart
-				className="mt-6 !h-72 sm:hidden"
+				className="mt-6 h-72! sm:hidden"
 				data={data}
 				index="date"
 				categories={categories}

@@ -150,7 +150,7 @@ const FilterScroll = React.forwardRef(
         </div>
 
         <div
-          className="pointer-events-none absolute bottom-0 left-0 h-16 w-full bg-gradient-to-t from-white"
+          className="pointer-events-none absolute bottom-0 left-0 h-16 w-full bg-linear-to-t from-white"
           style={{ opacity: 1 - Math.pow(scrollProgress, 2) }}
         ></div>
       </>
@@ -189,7 +189,7 @@ export default function Example() {
           valueFormatter={valueFormatter}
           className="mt-4"
         />
-        <div className="absolute inset-x-0 bottom-0 flex justify-center rounded-b-lg bg-gradient-to-t from-white to-transparent dark:from-[#090E1A] py-7">
+        <div className="absolute inset-x-0 bottom-0 flex justify-center rounded-b-lg bg-linear-to-t from-white to-transparent dark:from-[#090E1A] py-7">
           <Dialog>
             <DialogTrigger asChild>
               <Button variant="secondary">Show more</Button>

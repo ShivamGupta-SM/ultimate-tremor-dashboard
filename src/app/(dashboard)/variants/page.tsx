@@ -131,7 +131,7 @@ export default function VariantsPage() {
 										</Badge>
 									</TableCell>
 									<TableCell>
-										<button className="rounded p-1.5 text-gray-400 hover:bg-gray-100 hover:text-gray-600 dark:hover:bg-gray-800">
+										<button type="button" className="rounded p-1.5 text-gray-400 hover:bg-gray-100 hover:text-gray-600 dark:hover:bg-gray-800">
 											<Copy className="size-4" />
 										</button>
 									</TableCell>

@@ -66,7 +66,7 @@ export default function Example() {
 					</Select>
 				</div>
 				{/* gradient for demo purpose */}
-				<div className="absolute inset-x-0 bottom-0 -mb-1 h-14 rounded-b-lg bg-gradient-to-t from-white via-white to-transparent dark:from-gray-950 dark:via-gray-950 dark:to-transparent" />
+				<div className="absolute inset-x-0 bottom-0 -mb-1 h-14 rounded-b-lg bg-linear-to-t from-white via-white to-transparent dark:from-gray-950 dark:via-gray-950 dark:to-transparent" />
 			</div>
 		</div>
 	)

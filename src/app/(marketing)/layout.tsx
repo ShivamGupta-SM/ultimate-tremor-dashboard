@@ -10,7 +10,7 @@ const navigation = [
 
 function MarketingHeader() {
 	return (
-		<header className="fixed inset-x-0 top-0 z-50 border-b border-gray-200 bg-white/80 backdrop-blur-sm dark:border-gray-800 dark:bg-gray-950/80">
+		<header className="fixed inset-x-0 top-0 z-50 border-b border-gray-200 bg-white/80 backdrop-blur-xs dark:border-gray-800 dark:bg-gray-950/80">
 			<nav className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
 				<div className="flex items-center gap-8">
 					<Link href="/" className="flex items-center gap-2">

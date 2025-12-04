@@ -48,7 +48,7 @@ export default function Employees() {
 
 	return (
 		<div className="obfuscate">
-			<div className="!mx-auto max-w-lg" key={`header-${animationKey}`}>
+			<div className="mx-auto! max-w-lg" key={`header-${animationKey}`}>
 				<div style={{ animation: "revealBottom 300ms ease-in-out backwards" }}>
 					<h1 className="text-base font-semibold text-gray-900 dark:text-gray-50 sm:text-xl">
 						How many employees does your company have?
@@ -113,7 +113,7 @@ export default function Employees() {
 				<Button
 					variant="secondary"
 					onClick={resetAnimation}
-					className="group !mx-auto mt-8 flex gap-2"
+					className="group mx-auto! mt-8 flex gap-2"
 				>
 					<RiRefreshLine
 						aria-hidden="true"

@@ -141,7 +141,7 @@ export default function Example() {
 
 								<Button
 									variant="ghost"
-									className="p-2 !text-gray-500 hover:!bg-red-50 hover:!text-red-500 dark:!text-gray-500 hover:dark:!text-gray-300"
+									className="p-2 text-gray-500! hover:bg-red-50! hover:text-red-500! dark:text-gray-500! hover:dark:text-gray-300!"
 								>
 									<RiDeleteBin4Fill className="size-5 shrink-0" aria-hidden="true" />
 									<span className="sr-only">Remove {member.email}</span>

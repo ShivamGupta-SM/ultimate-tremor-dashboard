@@ -278,7 +278,7 @@ export default function TableCheckbox() {
 					</TableBody>
 					<TableFoot>
 						<TableRow>
-							<TableHeaderCell colSpan={1} className="!border-transparent">
+							<TableHeaderCell colSpan={1} className="border-transparent!">
 								<Checkbox
 									checked={
 										table.getIsAllPageRowsSelected()
@@ -294,7 +294,7 @@ export default function TableCheckbox() {
 							</TableHeaderCell>
 							<TableHeaderCell
 								colSpan={7}
-								className="!border-transparent !font-normal !tabular-nums"
+								className="border-transparent! font-normal! tabular-nums!"
 							>
 								{Object.keys(rowSelection).length} of {table.getRowModel().rows.length} Page Row(s)
 								selected

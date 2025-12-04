@@ -76,7 +76,7 @@ export default function Example() {
 						<p className="font-medium text-gray-900 dark:text-gray-50">Locations</p>
 						<TabsList
 							variant="solid"
-							className="!overflow-visible !bg-transparent !p-0 dark:!bg-transparent"
+							className="overflow-visible! bg-transparent! p-0! dark:bg-transparent!"
 						>
 							{tabs.map((item) => (
 								<TabsTrigger

@@ -165,11 +165,11 @@ export default function Example() {
 						<Button>Add workspace</Button>
 					</div>
 				</div>
-				<Divider className="!my-4" />
+				<Divider className="my-4!" />
 				<TabsContent value="tab1">
 					<ul className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
 						{data.map((workspace) => (
-							<Card key={workspace.name} className="relative overflow-hidden !p-0" asChild>
+							<Card key={workspace.name} className="relative overflow-hidden p-0!" asChild>
 								<li>
 									<div className="border-b border-gray-200 bg-gray-50 p-6 dark:border-gray-800 dark:bg-gray-900">
 										<div className="flex items-center space-x-3">

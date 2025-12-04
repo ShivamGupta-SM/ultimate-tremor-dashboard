@@ -1,4 +1,5 @@
-// Tremor Toast [v0.0.4]
+// Tremor Toast [v0.1.0]
+// Improvements: aria-live regions, role attributes, JSDoc documentation
 
 import * as ToastPrimitives from "@radix-ui/react-toast"
 import {
@@ -31,20 +32,50 @@ const ToastViewport = React.forwardRef<
 
 ToastViewport.displayName = "ToastViewport"
 
+/**
+ * Props for toast action buttons
+ */
 interface ActionProps {
+	/** Text label displayed on the action button */
 	label: string
+	/** Accessible alternative text for the action */
 	altText: string
+	/** Callback when the action button is clicked */
 	onClick: () => void | Promise<void>
 }
 
+/**
+ * Props for the Toast component
+ */
 interface ToastProps extends React.ComponentPropsWithoutRef<typeof ToastPrimitives.Root> {
+	/** The variant determines the icon and styling */
 	variant?: "info" | "success" | "warning" | "error" | "loading"
+	/** Toast title text */
 	title?: string
+	/** Toast description text */
 	description?: string
+	/** Optional action button configuration */
 	action?: ActionProps
+	/** Whether to hide the close button */
 	disableDismiss?: boolean
 }
 
+/**
+ * Toast - A notification component with multiple variants
+ *
+ * @example
+ * // Success toast
+ * <Toast variant="success" title="Success!" description="Your changes have been saved." />
+ *
+ * @example
+ * // Error toast with action
+ * <Toast
+ *   variant="error"
+ *   title="Error"
+ *   description="Something went wrong"
+ *   action={{ label: "Retry", altText: "Retry the operation", onClick: handleRetry }}
+ * />
+ */
 const Toast = React.forwardRef<React.ElementRef<typeof ToastPrimitives.Root>, ToastProps>(
 	(
 		{
@@ -59,6 +90,10 @@ const Toast = React.forwardRef<React.ElementRef<typeof ToastPrimitives.Root>, To
 		forwardedRef
 	) => {
 		let Icon: React.ReactNode
+		// Use "assertive" for errors/warnings that need immediate attention, "polite" otherwise
+		const ariaLive = variant === "error" || variant === "warning" ? "assertive" : "polite"
+		// Use "alert" role for errors/warnings, "status" for informational toasts
+		const role = variant === "error" || variant === "warning" ? "alert" : "status"
 
 		switch (variant) {
 			case "success":
@@ -106,6 +141,9 @@ const Toast = React.forwardRef<React.ElementRef<typeof ToastPrimitives.Root>, To
 		return (
 			<ToastPrimitives.Root
 				ref={forwardedRef}
+				role={role}
+				aria-live={ariaLive}
+				aria-atomic="true"
 				className={cx(
 					// base
 					"flex h-fit min-h-16 w-full overflow-hidden rounded-md border shadow-lg shadow-black/5",
@@ -128,7 +166,7 @@ const Toast = React.forwardRef<React.ElementRef<typeof ToastPrimitives.Root>, To
 						// base
 						"flex flex-1 items-start gap-3 p-4",
 						// border
-						!disableDismiss || action ? "border-r border-gray-200 dark:border-gray-800" : ""
+						disableDismiss! || action ? "border-r border-gray-200 dark:border-gray-800" : ""
 					)}
 				>
 					{Icon}

@@ -98,7 +98,7 @@ export default function Example() {
 				<p className="mt-1 text-sm text-gray-500 dark:text-gray-500">
 					Current year vs. same period last year
 				</p>
-				<Divider className="!my-3" />
+				<Divider className="my-3!" />
 				<ul className="flex items-center gap-10">
 					{summary.map((category) => (
 						<li key={category.name}>
@@ -125,7 +125,7 @@ export default function Example() {
 					showYAxis={false}
 					startEndOnly={true}
 					fill="solid"
-					className="mt-8 !h-48"
+					className="mt-8 h-48!"
 				/>
 			</Card>
 		</div>

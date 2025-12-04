@@ -1,4 +1,5 @@
-// Tremor Switch [v0.0.1]
+// Tremor Switch [v0.1.0]
+// Improvements: JSDoc documentation, type exports
 
 import * as SwitchPrimitives from "@radix-ui/react-switch"
 import React from "react"
@@ -59,10 +60,31 @@ const switchVariants = tv({
 	},
 })
 
+/**
+ * Props for the Switch component
+ */
 interface SwitchProps
 	extends Omit<React.ComponentPropsWithoutRef<typeof SwitchPrimitives.Root>, "asChild">,
 		VariantProps<typeof switchVariants> {}
 
+/**
+ * Switch - A control that allows toggling between checked and unchecked states
+ *
+ * @example
+ * // Basic usage
+ * <Switch />
+ *
+ * @example
+ * // With label
+ * <div className="flex items-center gap-2">
+ *   <Switch id="airplane-mode" />
+ *   <Label htmlFor="airplane-mode">Airplane Mode</Label>
+ * </div>
+ *
+ * @example
+ * // Small size
+ * <Switch size="small" />
+ */
 const Switch = React.forwardRef<React.ElementRef<typeof SwitchPrimitives.Root>, SwitchProps>(
 	({ className, size, ...props }: SwitchProps, forwardedRef) => {
 		const { root, thumb } = switchVariants({ size })
@@ -81,4 +103,4 @@ const Switch = React.forwardRef<React.ElementRef<typeof SwitchPrimitives.Root>, 
 
 Switch.displayName = "Switch"
 
-export { Switch }
+export { Switch, switchVariants, type SwitchProps }

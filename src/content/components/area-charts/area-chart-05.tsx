@@ -70,7 +70,7 @@ const data = [
 export default function Example() {
 	return (
 		<div className="obfuscate">
-			<Card className="overflow-hidden !p-0 sm:mx-auto sm:w-full">
+			<Card className="overflow-hidden p-0! sm:mx-auto sm:w-full">
 				<div className="p-6">
 					<p className="text-sm text-gray-500 dark:text-gray-500">Balance</p>
 					<p className="text-2xl font-semibold text-gray-900 dark:text-gray-50">$60,143</p>
@@ -82,7 +82,7 @@ export default function Example() {
 						yAxisWidth={45}
 						valueFormatter={valueFormatter}
 						fill="solid"
-						className="mt-8 hidden !h-60 sm:block"
+						className="mt-8 hidden h-60! sm:block"
 					/>
 					<AreaChart
 						data={data}
@@ -93,7 +93,7 @@ export default function Example() {
 						startEndOnly={true}
 						valueFormatter={valueFormatter}
 						fill="solid"
-						className="mt-8 !h-48 sm:hidden"
+						className="mt-8 h-48! sm:hidden"
 					/>
 				</div>
 				<div className="rounded-b-md border-t border-gray-200 bg-gray-50 px-6 py-4 dark:border-gray-900 dark:bg-[#090E1A]">

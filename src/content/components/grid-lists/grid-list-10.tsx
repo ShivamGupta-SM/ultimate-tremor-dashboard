@@ -77,10 +77,10 @@ export default function Example() {
 					{data.length}
 				</span>
 			</div>
-			<Divider className="!my-4" />
+			<Divider className="my-4!" />
 			<dl className="mt-4 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
 				{data.map((item) => (
-					<Card key={item.name} className="relative flex flex-col justify-between !p-2">
+					<Card key={item.name} className="relative flex flex-col justify-between p-2!">
 						<div className="h-28">
 							<ContentPlaceholder />
 						</div>

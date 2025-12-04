@@ -90,17 +90,17 @@ export default function Example() {
 				</header>
 				<main>
 					<div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
-						<Card className="!h-36 !p-2">
+						<Card className="h-36! p-2!">
 							<ContentPlaceholder />
 						</Card>
-						<Card className="!h-36 !p-2">
+						<Card className="h-36! p-2!">
 							<ContentPlaceholder />
 						</Card>
-						<Card className="!h-36 !p-2">
+						<Card className="h-36! p-2!">
 							<ContentPlaceholder />
 						</Card>
 					</div>
-					<Card className="mt-4 !h-96 !p-2">
+					<Card className="mt-4 h-96! p-2!">
 						<ContentPlaceholder />
 					</Card>
 				</main>

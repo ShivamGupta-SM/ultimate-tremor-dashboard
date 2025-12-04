@@ -254,7 +254,7 @@ export default function Example() {
 		<div className="obfuscate">
 			<dl className="space-y-6 sm:mx-auto sm:max-w-md">
 				{summary.map((stock) => (
-					<Card key={stock.ticker} className="flex items-center justify-between space-x-4 !p-4">
+					<Card key={stock.ticker} className="flex items-center justify-between space-x-4 p-4!">
 						<div className="truncate">
 							<dt className="truncate text-sm font-medium text-gray-900 dark:text-gray-50">
 								{stock.ticker}

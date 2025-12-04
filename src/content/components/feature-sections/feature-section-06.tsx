@@ -57,7 +57,7 @@ export default function Example() {
 			<span className="block text-lg font-semibold tracking-tighter text-blue-500">AI-Powered</span>
 			<h2
 				id="features-title"
-				className="mt-2 inline-block bg-gradient-to-br from-gray-900 to-gray-800 bg-clip-text py-2 text-3xl font-bold tracking-tighter text-transparent dark:from-gray-50 dark:to-gray-300 sm:text-5xl"
+				className="mt-2 inline-block bg-linear-to-br from-gray-900 to-gray-800 bg-clip-text py-2 text-3xl font-bold tracking-tighter text-transparent dark:from-gray-50 dark:to-gray-300 sm:text-5xl"
 			>
 				Revolutionize your customer service
 			</h2>
@@ -85,10 +85,10 @@ export default function Example() {
 					</div>
 					<GlobeCanvas />
 				</a>
-				<div className="rounded-b-2xl rounded-t bg-gradient-to-br from-blue-400 to-blue-600 p-8 shadow-lg shadow-blue-500/20 lg:rounded-l lg:rounded-r-2xl">
+				<div className="rounded-b-2xl rounded-t bg-linear-to-br from-blue-400 to-blue-600 p-8 shadow-lg shadow-blue-500/20 lg:rounded-l lg:rounded-r-2xl">
 					<figure className="flex h-full flex-col justify-between">
 						<blockquote className="text-base font-medium text-gray-50 sm:text-lg/8">
-							<p className="relative bg-gradient-to-br from-blue-100 to-white bg-clip-text font-medium leading-7 tracking-tighter text-transparent before:absolute before:right-full before:top-0">
+							<p className="relative bg-linear-to-br from-blue-100 to-white bg-clip-text font-medium leading-7 tracking-tighter text-transparent before:absolute before:right-full before:top-0">
 								The AI-powered customer support has completely transformed our service capabilities.
 								We've seen a 70% reduction in response times and a significant increase in customer
 								satisfaction scores.

@@ -10,13 +10,18 @@ import { cx, focusRing } from "@/lib/utils"
 const buttonVariants = tv({
 	base: [
 		// base
-		"relative inline-flex items-center justify-center whitespace-nowrap rounded-md border px-3 py-2 text-center text-sm font-medium shadow-sm transition-all duration-100 ease-in-out",
+		"relative inline-flex items-center justify-center whitespace-nowrap rounded-md border text-center font-medium shadow-xs transition-all duration-100 ease-in-out",
 		// disabled
 		"disabled:pointer-events-none disabled:shadow-none",
 		// focus
 		focusRing,
 	],
 	variants: {
+		size: {
+			sm: "h-8 px-2.5 text-xs",
+			md: "h-9 px-3 text-sm",
+			lg: "h-10 px-4 text-sm",
+		},
 		variant: {
 			primary: [
 				// border
@@ -89,6 +94,7 @@ const buttonVariants = tv({
 	},
 	defaultVariants: {
 		variant: "primary",
+		size: "md",
 	},
 })
 
@@ -109,6 +115,7 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
 			className,
 			disabled,
 			variant,
+			size,
 			children,
 			...props
 		}: ButtonProps,
@@ -118,7 +125,7 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
 		return (
 			<Component
 				ref={forwardedRef}
-				className={cx(buttonVariants({ variant }), className)}
+				className={cx(buttonVariants({ variant, size }), className)}
 				disabled={disabled || isLoading}
 				tremor-id="tremor-raw"
 				{...props}

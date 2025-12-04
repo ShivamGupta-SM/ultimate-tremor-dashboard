@@ -42,7 +42,7 @@ export default function Example() {
 			<div className="mx-auto px-4 py-20">
 				<h2
 					id="benefits-title"
-					className="inline-block bg-gradient-to-t from-gray-900 to-gray-800 bg-clip-text py-2 text-3xl font-bold tracking-tighter text-transparent dark:from-gray-50 dark:to-gray-300 md:text-5xl"
+					className="inline-block bg-linear-to-t from-gray-900 to-gray-800 bg-clip-text py-2 text-3xl font-bold tracking-tighter text-transparent dark:from-gray-50 dark:to-gray-300 md:text-5xl"
 				>
 					What&rsquo;s in for you
 				</h2>

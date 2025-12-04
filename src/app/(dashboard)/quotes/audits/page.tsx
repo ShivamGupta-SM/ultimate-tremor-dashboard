@@ -79,13 +79,13 @@ export default function Audits() {
 													key={index}
 													className="flex items-center justify-between py-2.5 text-sm"
 												>
-													<a
-														href="#"
+													<button
+														type="button"
 														className="flex items-center gap-2 text-blue-500 hover:underline hover:underline-offset-4 dark:text-blue-500"
 													>
 														<Link className="size-4 shrink-0" aria-hidden="true" />
 														{doc.name}
-													</a>
+													</button>
 													<div className="flex items-center gap-2">
 														<button
 															type="button"

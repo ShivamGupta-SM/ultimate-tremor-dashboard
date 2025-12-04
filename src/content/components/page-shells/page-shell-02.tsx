@@ -46,7 +46,7 @@ export default function Example() {
 				</header>
 				<Divider />
 				<main>
-					<Card className="!p-0">
+					<Card className="p-0!">
 						<div className="grid-cols-12 divide-y divide-gray-200 dark:divide-gray-800 md:grid md:divide-x md:divide-y-0">
 							<div className="divide-y divide-gray-200 px-2 dark:divide-gray-800 md:col-span-4">
 								<div className="h-28 py-2">
@@ -65,7 +65,7 @@ export default function Example() {
 						</div>
 					</Card>
 					<dl className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
-						<Card className="!p-0">
+						<Card className="p-0!">
 							<div className="border-b border-gray-200 px-4 py-2 dark:border-gray-800">
 								<dt className="text-sm font-medium text-gray-900 dark:text-gray-50">Title</dt>
 							</div>
@@ -73,7 +73,7 @@ export default function Example() {
 								<ContentPlaceholder />
 							</div>
 						</Card>
-						<Card className="!p-0">
+						<Card className="p-0!">
 							<div className="border-b border-gray-200 px-4 py-2 dark:border-gray-800">
 								<dt className="text-sm font-medium text-gray-900 dark:text-gray-50">Title</dt>
 							</div>
@@ -81,7 +81,7 @@ export default function Example() {
 								<ContentPlaceholder />
 							</div>
 						</Card>
-						<Card className="!p-0">
+						<Card className="p-0!">
 							<div className="border-b border-gray-200 px-4 py-2 dark:border-gray-800">
 								<dt className="text-sm font-medium text-gray-900 dark:text-gray-50">Title</dt>
 							</div>
@@ -89,7 +89,7 @@ export default function Example() {
 								<ContentPlaceholder />
 							</div>
 						</Card>
-						<Card className="!p-0">
+						<Card className="p-0!">
 							<div className="border-b border-gray-200 px-4 py-2 dark:border-gray-800">
 								<dt className="text-sm font-medium text-gray-900 dark:text-gray-50">Title</dt>
 							</div>

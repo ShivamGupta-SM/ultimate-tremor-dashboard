@@ -203,7 +203,7 @@ export default function Example() {
 										>
 											<div
 												className={cx(
-													!plan.isStarter
+													plan!.isStarter
 														? "text-blue-600 dark:text-blue-400"
 														: "text-gray-900 dark:text-gray-50",
 													"font-semibold leading-7"

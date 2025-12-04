@@ -88,7 +88,7 @@ export default function Example() {
 				</div>
 			</div>
 			<Divider />
-			<Card className="overflow-hidden !p-0">
+			<Card className="overflow-hidden p-0!">
 				<div className="border-b border-gray-200 bg-gray-50 px-6 py-4 dark:border-gray-900 dark:bg-[#090E1A]">
 					<h3 className="text-sm font-medium text-gray-900 dark:text-gray-50">Overview</h3>
 				</div>
@@ -121,7 +121,7 @@ export default function Example() {
 					))}
 				</ul>
 			</Card>
-			<Divider className="!my-10">More info</Divider>
+			<Divider className="my-10!">More info</Divider>
 			<div className="grid grid-cols-1 gap-10 md:grid-cols-2">
 				<div>
 					<h4 className="font-semibold text-gray-900 dark:text-gray-50">Repository Summary</h4>
@@ -147,7 +147,7 @@ export default function Example() {
 						showLegend={false}
 						layout="vertical"
 						yAxisWidth={85}
-						className="mt-4 !h-48"
+						className="mt-4 h-48!"
 					/>
 				</div>
 			</div>

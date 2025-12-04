@@ -85,7 +85,7 @@ export default function Example() {
 					</div>
 					<Input
 						type="search"
-						className="mt-2 !h-9 w-full sm:mt-4 sm:max-w-sm"
+						className="mt-2 h-9! w-full sm:mt-4 sm:max-w-sm"
 						placeholder="Search reports..."
 					/>
 				</header>
@@ -93,13 +93,13 @@ export default function Example() {
 					<Accordion type="multiple" defaultValue={["item-1"]} className="mt-6 space-y-4">
 						<AccordionItem
 							value="item-1"
-							className="rounded-md border !border-gray-200 !px-4 dark:!border-gray-800"
+							className="rounded-md border border-gray-200! px-4! dark:border-gray-800!"
 						>
 							<AccordionTrigger>Recent (3)</AccordionTrigger>
 							<AccordionContent>
 								<dl className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
 									{data.slice(0, 3).map((item) => (
-										<Card key={item.id} className="relative !p-2">
+										<Card key={item.id} className="relative p-2!">
 											<div className="h-20">
 												<ContentPlaceholder />
 											</div>
@@ -120,13 +120,13 @@ export default function Example() {
 						</AccordionItem>
 						<AccordionItem
 							value="item-2"
-							className="rounded-md !border !border-gray-200 !px-4 dark:!border-gray-800"
+							className="rounded-md border! border-gray-200! px-4! dark:border-gray-800!"
 						>
 							<AccordionTrigger>All (6)</AccordionTrigger>
 							<AccordionContent>
 								<dl className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
 									{data.map((item) => (
-										<Card key={item.id} className="relative !p-2">
+										<Card key={item.id} className="relative p-2!">
 											<div className="h-20">
 												<ContentPlaceholder />
 											</div>

@@ -62,13 +62,13 @@ export default function Billing() {
 				</h4>
 				<p className="mt-1 max-w-2xl text-sm leading-6 text-gray-500">
 					Boost your analytics and unlock advanced features with our premium plans.{" "}
-					<a
-						href="#"
+					<button
+						type="button"
 						className="inline-flex items-center gap-1 text-indigo-600 dark:text-indigo-500"
 					>
 						Compare plans
 						<RiArrowRightUpLine className="size-4 shrink-0" aria-hidden="true" />
-					</a>
+					</button>
 				</p>
 			</div>
 			<div className="mt-6 space-y-10">
@@ -256,13 +256,13 @@ export default function Billing() {
 											<Switch id="bot-protection" name="bot-protection" />
 											<Label htmlFor="bot-protection">Activate</Label>
 										</div>
-										<a
-											href="#"
+										<button
+											type="button"
 											className="inline-flex items-center gap-1 text-sm text-indigo-600 dark:text-indigo-500"
 										>
 											Learn more
 											<RiArrowRightUpLine className="size-4 shrink-0" aria-hidden="true" />
-										</a>
+										</button>
 									</div>
 								</Card>
 								<Card className="overflow-hidden p-0">
@@ -281,13 +281,13 @@ export default function Billing() {
 											<Switch id="insights" name="insights" />
 											<Label htmlFor="insights">Activate</Label>
 										</div>
-										<a
-											href="#"
+										<button
+											type="button"
 											className="inline-flex items-center gap-1 text-sm text-indigo-600 dark:text-indigo-500"
 										>
 											Learn more
 											<RiArrowRightUpLine className="size-4 shrink-0" aria-hidden="true" />
-										</a>
+										</button>
 									</div>
 								</Card>
 							</div>

@@ -59,7 +59,7 @@ export default function Example() {
 				showYAxis={false}
 				showTooltip={false}
 				startEndOnly={true}
-				className="mt-10 !h-72"
+				className="mt-10 h-72!"
 			/>
 		</div>
 	)

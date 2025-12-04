@@ -253,7 +253,7 @@ export default function Example() {
 			<p className="mt-1 text-sm/6 text-gray-500 dark:text-gray-500">
 				All your metrics in one overview.
 			</p>
-			<Card className="mt-6 overflow-hidden !p-0">
+			<Card className="mt-6 overflow-hidden p-0!">
 				<dl className="grid grid-cols-1 gap-px bg-gray-200 dark:bg-gray-900 sm:grid-cols-2 lg:grid-cols-3">
 					{stats.map((stat) => (
 						<div key={stat.name} className="group relative">
@@ -283,7 +283,7 @@ export default function Example() {
 									fill="solid"
 									className="mt-4 h-10 w-full"
 								/>
-								<Divider className="!my-0 block pb-4 pt-6 sm:hidden" />
+								<Divider className="my-0! block pb-4 pt-6 sm:hidden" />
 								<div className="flex w-full items-center justify-end gap-2 sm:hidden">
 									<a
 										href="#"
@@ -320,10 +320,10 @@ export default function Example() {
 					))}
 				</dl>
 			</Card>
-			<TableRoot className="mt-8 !overflow-visible">
+			<TableRoot className="mt-8 overflow-visible!">
 				<div className="overflow-hidden overflow-x-scroll rounded-lg shadow-sm ring-1 ring-gray-200 dark:ring-gray-800">
-					<Table className="!border-transparent">
-						<TableHead className="!bg-gray-50 dark:!bg-gray-900">
+					<Table className="border-transparent!">
+						<TableHead className="bg-gray-50! dark:bg-gray-900!">
 							<TableRow>
 								<TableHeaderCell>Time period</TableHeaderCell>
 								<TableHeaderCell className="text-right">Overall costs</TableHeaderCell>

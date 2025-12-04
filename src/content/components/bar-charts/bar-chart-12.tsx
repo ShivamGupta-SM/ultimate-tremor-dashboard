@@ -94,7 +94,7 @@ export const CustomTooltip = ({ payload, active }: TooltipProps) => {
 									width: `${cappedValue}%`,
 									transition: "all duration-300",
 								}}
-								className="absolute h-1.5 rounded-r-full bg-gradient-to-r from-gray-400 to-gray-300 dark:from-gray-400 dark:to-gray-500"
+								className="absolute h-1.5 rounded-r-full bg-linear-to-r from-gray-400 to-gray-300 dark:from-gray-400 dark:to-gray-500"
 							/>
 						</span>
 					) : (
@@ -104,7 +104,7 @@ export const CustomTooltip = ({ payload, active }: TooltipProps) => {
 									width: `${Math.abs(cappedValue)}%`,
 									transition: "all duration-300",
 								}}
-								className="absolute right-0 h-1.5 rounded-l-full bg-gradient-to-l from-gray-400 to-gray-300 dark:from-gray-400 dark:to-gray-500"
+								className="absolute right-0 h-1.5 rounded-l-full bg-linear-to-l from-gray-400 to-gray-300 dark:from-gray-400 dark:to-gray-500"
 							/>
 						</span>
 					)}

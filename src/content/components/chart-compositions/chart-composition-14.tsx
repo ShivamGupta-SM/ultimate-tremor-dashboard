@@ -333,19 +333,19 @@ export default function Example() {
 				Get insights with our advanced AI-powered analytics.
 			</p>
 			<div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-				<Card className="mt-6 overflow-hidden !p-0">
+				<Card className="mt-6 overflow-hidden p-0!">
 					<div className="flex items-center justify-between border-b border-gray-200 bg-gray-50 p-4 dark:border-gray-900 dark:bg-gray-900">
 						<h1 className="text-sm font-medium text-gray-900 dark:text-gray-50">Uptime summary</h1>
 						<DropdownMenu>
 							<DropdownMenuTrigger asChild>
-								<Button variant="secondary" className="!p-1">
+								<Button variant="secondary" className="p-1!">
 									<RiMoreLine
 										className="size-5 shrink-0 text-gray-900 dark:text-gray-50"
 										aria-hidden="true"
 									/>
 								</Button>
 							</DropdownMenuTrigger>
-							<DropdownMenuContent align="end" className="!w-36">
+							<DropdownMenuContent align="end" className="w-36!">
 								<DropdownMenuItem>Edit</DropdownMenuItem>
 								<DropdownMenuItem>Refresh</DropdownMenuItem>
 								<DropdownMenuSeparator />
@@ -412,21 +412,21 @@ export default function Example() {
 						</ul>
 					</div>
 				</Card>
-				<Card className="mt-6 overflow-hidden !p-0">
+				<Card className="mt-6 overflow-hidden p-0!">
 					<div className="flex items-center justify-between border-b border-gray-200 bg-gray-50 p-4 dark:border-gray-900 dark:bg-gray-900">
 						<h1 className="text-sm font-medium text-gray-900 dark:text-gray-50">
 							Incident summary
 						</h1>
 						<DropdownMenu>
 							<DropdownMenuTrigger asChild>
-								<Button variant="secondary" className="!p-1">
+								<Button variant="secondary" className="p-1!">
 									<RiMoreLine
 										className="size-5 shrink-0 text-gray-900 dark:text-gray-50"
 										aria-hidden="true"
 									/>
 								</Button>
 							</DropdownMenuTrigger>
-							<DropdownMenuContent align="end" className="!w-36">
+							<DropdownMenuContent align="end" className="w-36!">
 								<DropdownMenuItem>Edit</DropdownMenuItem>
 								<DropdownMenuItem>Refresh</DropdownMenuItem>
 								<DropdownMenuSeparator />
@@ -517,19 +517,19 @@ export default function Example() {
 					</div>
 				</Card>
 			</div>
-			<Card className="mt-6 overflow-hidden !p-0">
+			<Card className="mt-6 overflow-hidden p-0!">
 				<div className="flex items-center justify-between border-b border-gray-200 bg-gray-50 p-4 dark:border-gray-900 dark:bg-gray-900">
 					<h1 className="text-sm font-medium text-gray-900 dark:text-gray-50">Log monitoring</h1>
 					<DropdownMenu>
 						<DropdownMenuTrigger asChild>
-							<Button variant="secondary" className="!p-1">
+							<Button variant="secondary" className="p-1!">
 								<RiMoreLine
 									className="size-5 shrink-0 text-gray-900 dark:text-gray-50"
 									aria-hidden="true"
 								/>
 							</Button>
 						</DropdownMenuTrigger>
-						<DropdownMenuContent align="end" className="!w-36">
+						<DropdownMenuContent align="end" className="w-36!">
 							<DropdownMenuItem>Edit</DropdownMenuItem>
 							<DropdownMenuItem>Refresh</DropdownMenuItem>
 							<DropdownMenuSeparator />

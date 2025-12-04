@@ -28,9 +28,9 @@ export default function Example() {
 					<p className="mt-2 text-sm/6 text-gray-500 dark:text-gray-500">
 						Do more with your data and unlock new insights with our advanced features and add-ons.
 					</p>
-					<Divider className="!my-10" />
+					<Divider className="my-10!" />
 					<form action="#" method="POST">
-						<Card className="!p-0">
+						<Card className="p-0!">
 							<div className="p-6">
 								<p className="text-sm text-gray-500 dark:text-gray-500">$25/month</p>
 								<h3 className="mt-4 font-semibold text-gray-900 dark:text-gray-50">
@@ -57,7 +57,7 @@ export default function Example() {
 									</a>
 								</div>
 							</div>
-							<Divider className="!my-0" />
+							<Divider className="my-0!" />
 							<div className="p-6">
 								<p className="text-sm text-gray-500 dark:text-gray-500">$100/month</p>
 								<h3 className="mt-4 font-semibold text-gray-900 dark:text-gray-50">
@@ -84,7 +84,7 @@ export default function Example() {
 									</a>
 								</div>
 							</div>
-							<Divider className="!my-0" />
+							<Divider className="my-0!" />
 							<div className="p-6">
 								<p className="text-sm text-gray-500 dark:text-gray-500">$90/month</p>
 								<h3 className="mt-4 font-semibold text-gray-900 dark:text-gray-50">

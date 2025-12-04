@@ -59,7 +59,7 @@ const data = [
 
 export default function Example() {
 	return (
-		<Card className="!p-0 sm:mx-auto sm:max-w-xl">
+		<Card className="p-0! sm:mx-auto sm:max-w-xl">
 			<div className="border-b border-gray-200 px-4 py-4 dark:border-gray-900">
 				<h3 className="text-sm font-medium text-gray-900 dark:text-gray-50">
 					Sales potential realization ($)

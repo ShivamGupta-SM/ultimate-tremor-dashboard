@@ -110,7 +110,7 @@ export default function Example() {
 					colors={showComparison ? ["cyan", "blue"] : ["blue"]}
 					valueFormatter={valueFormatter}
 					showYAxis={false}
-					className="mt-4 !h-56 sm:hidden"
+					className="mt-4 h-56! sm:hidden"
 				/>
 				<Divider />
 				<div className="mb-2 flex items-center space-x-3">

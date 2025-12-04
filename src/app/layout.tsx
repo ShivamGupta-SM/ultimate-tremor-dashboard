@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import localFont from "next/font/local"
 import { ThemeProvider } from "next-themes"
 import { NuqsAdapter } from "nuqs/adapters/next/app"
+import { QueryProvider } from "@/lib/query-client"
 import "./globals.css"
 import { siteConfig } from "./siteConfig"
 
@@ -54,7 +55,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 				className={`${geistSans.variable} ${geistMono.variable} h-full bg-white antialiased dark:bg-gray-950`}
 			>
 				<ThemeProvider defaultTheme="system" disableTransitionOnChange attribute="class">
-					<NuqsAdapter>{children}</NuqsAdapter>
+					<QueryProvider>
+						<NuqsAdapter>{children}</NuqsAdapter>
+					</QueryProvider>
 				</ThemeProvider>
 			</body>
 		</html>

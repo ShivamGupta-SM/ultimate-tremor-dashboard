@@ -103,7 +103,7 @@ export default function InboxPage() {
 								) : (
 									<MailOpen className="size-5 text-gray-400" />
 								)}
-								<button className="text-gray-400 hover:text-yellow-500">
+								<button type="button" className="text-gray-400 hover:text-yellow-500">
 									<Star
 										className={cx("size-4", message.starred && "fill-yellow-400 text-yellow-400")}
 									/>
@@ -140,13 +140,13 @@ export default function InboxPage() {
 								</p>
 							</div>
 							<div className="flex shrink-0 items-center gap-1">
-								<button className="rounded p-1.5 text-gray-400 hover:bg-gray-100 hover:text-gray-600 dark:hover:bg-gray-800">
+								<button type="button" className="rounded p-1.5 text-gray-400 hover:bg-gray-100 hover:text-gray-600 dark:hover:bg-gray-800">
 									<Reply className="size-4" />
 								</button>
-								<button className="rounded p-1.5 text-gray-400 hover:bg-gray-100 hover:text-gray-600 dark:hover:bg-gray-800">
+								<button type="button" className="rounded p-1.5 text-gray-400 hover:bg-gray-100 hover:text-gray-600 dark:hover:bg-gray-800">
 									<Forward className="size-4" />
 								</button>
-								<button className="rounded p-1.5 text-gray-400 hover:bg-gray-100 hover:text-red-500 dark:hover:bg-gray-800">
+								<button type="button" className="rounded p-1.5 text-gray-400 hover:bg-gray-100 hover:text-red-500 dark:hover:bg-gray-800">
 									<Trash2 className="size-4" />
 								</button>
 							</div>

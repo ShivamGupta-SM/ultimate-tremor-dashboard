@@ -29,7 +29,7 @@ export default function Example() {
 						Optimize your workspace with customizable settings and advanced features
 					</p>
 					<div className="mt-8 space-y-6">
-						<Card className="max-w-xl overflow-hidden !p-0">
+						<Card className="max-w-xl overflow-hidden p-0!">
 							<div className="border-b border-gray-200 bg-gray-50 px-4 py-3 dark:border-gray-900 dark:bg-gray-900">
 								<Label htmlFor="feature-1" className="font-medium">
 									Enable beta analytics features
@@ -53,7 +53,7 @@ export default function Example() {
 								<Switch name="feature-1" id="feature-1" aria-describedby="feature-1-description" />
 							</div>
 						</Card>
-						<Card className="max-w-xl overflow-hidden !p-0">
+						<Card className="max-w-xl overflow-hidden p-0!">
 							<div className="border-b border-gray-200 bg-gray-50 px-4 py-3 dark:border-gray-900 dark:bg-gray-900">
 								<Label htmlFor="feature-2" className="font-medium">
 									Enable test mode
@@ -77,7 +77,7 @@ export default function Example() {
 							</div>
 						</Card>
 					</div>
-					<Divider className="!my-10" />
+					<Divider className="my-10!" />
 					<div className="flex items-center justify-end space-x-4">
 						<Button type="button" variant="secondary">
 							Cancel

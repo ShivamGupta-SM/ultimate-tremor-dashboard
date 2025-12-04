@@ -48,7 +48,7 @@ export default function Example() {
 				</p>
 				<div className="mt-4 flex items-center justify-end space-x-4">
 					<span className="text-sm text-gray-500 dark:text-gray-500">Step 1/{steps.length}</span>
-					<ProgressBar value={25} showAnimation={false} className="!w-32" />
+					<ProgressBar value={25} showAnimation={false} className="w-32!" />
 				</div>
 				<ul className="mt-4 space-y-4">
 					{steps.map((step) => (

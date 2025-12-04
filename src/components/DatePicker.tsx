@@ -56,7 +56,7 @@ const TimeSegment = ({ segment, state }: TimeSegmentProps) => {
 			ref={ref}
 			className={cx(
 				// base
-				"relative block w-full appearance-none rounded-md border px-2.5 py-1.5 text-left uppercase tabular-nums shadow-sm outline-none transition sm:text-sm",
+				"relative block w-full appearance-none rounded-md border px-2.5 py-1.5 text-left uppercase tabular-nums shadow-xs outline-none transition sm:text-sm",
 				// border color
 				"border-gray-300 dark:border-gray-800",
 				// text color
@@ -68,19 +68,19 @@ const TimeSegment = ({ segment, state }: TimeSegmentProps) => {
 				// invalid (optional)
 				"invalid:border-red-500 invalid:ring-2 invalid:ring-red-200 group-aria-[invalid=true]/time-input:border-red-500 group-aria-[invalid=true]/time-input:ring-2 group-aria-[invalid=true]/time-input:ring-red-200 group-aria-[invalid=true]/time-input:dark:ring-red-400/20",
 				{
-					"!w-fit border-none bg-transparent px-0 text-gray-400 shadow-none": isDecorator,
+					"w-fit! border-none bg-transparent px-0 text-gray-400 shadow-none": isDecorator,
 					hidden: isSpace,
 					"border-gray-300 bg-gray-100 text-gray-400 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-500":
 						state.isDisabled,
-					"!bg-transparent !text-gray-400": !segment.isEditable,
+					"bg-transparent! text-gray-400!": segment!.isEditable,
 				}
 			)}
 		>
 			<span
 				aria-hidden="true"
 				className={cx("pointer-events-none block w-full text-left text-gray-700 sm:text-sm", {
-					hidden: !segment.isPlaceholder,
-					"h-0": !segment.isPlaceholder,
+					hidden: segment!.isPlaceholder,
+					"h-0": segment!.isPlaceholder,
 				})}
 			>
 				{segment.placeholder}
@@ -141,7 +141,7 @@ TimeInput.displayName = "TimeInput"
 const triggerStyles = tv({
 	base: [
 		// base
-		"peer flex w-full cursor-pointer appearance-none items-center gap-x-2 truncate rounded-md border px-3 py-2 shadow-sm outline-none transition-all sm:text-sm",
+		"peer flex w-full cursor-pointer appearance-none items-center gap-x-2 truncate rounded-md border px-3 py-2 shadow-xs outline-none transition-all sm:text-sm",
 		// background color
 		"bg-white dark:bg-gray-950",
 		// border color
@@ -350,7 +350,7 @@ const PresetContainer = <TPreset extends Preset, TValue>({
 							title={preset.label}
 							className={cx(
 								// base
-								"relative w-full overflow-hidden text-ellipsis whitespace-nowrap rounded border px-2.5 py-1.5 text-left text-base shadow-sm outline-none transition-all sm:border-none sm:py-2 sm:text-sm sm:shadow-none",
+								"relative w-full overflow-hidden text-ellipsis whitespace-nowrap rounded border px-2.5 py-1.5 text-left text-base shadow-xs outline-none transition-all sm:border-none sm:py-2 sm:text-sm sm:shadow-none",
 								// text color
 								"text-gray-700 dark:text-gray-300",
 								// border color

@@ -103,13 +103,13 @@ export default function Employees() {
 							<legend className="text-sm font-medium text-gray-900 dark:text-gray-50">
 								Select your job title
 							</legend>
-							<RadioCardGroup defaultValue={roles[2].value} className="!flex !flex-wrap !gap-3">
+							<RadioCardGroup defaultValue={roles[2].value} className="flex! flex-wrap! gap-3!">
 								{roles.map((item) => (
 									<RadioCardItem
 										value={item.value}
 										key={item.value}
 										className={cx(
-											"!w-fit !px-2.5 !py-2 text-sm text-gray-900 dark:text-gray-50",
+											"w-fit! px-2!.5 py-2! text-sm text-gray-900 dark:text-gray-50",
 											"data-[state=checked]:bg-blue-500 data-[state=checked]:text-white data-[state=checked]:dark:bg-blue-500 data-[state=checked]:dark:text-white"
 										)}
 									>
@@ -122,13 +122,13 @@ export default function Employees() {
 							<legend className="text-sm font-medium text-gray-900 dark:text-gray-50">
 								Select your industry
 							</legend>
-							<RadioCardGroup defaultValue={industry[0].value} className="!flex !flex-wrap !gap-3">
+							<RadioCardGroup defaultValue={industry[0].value} className="flex! flex-wrap! gap-3!">
 								{industry.map((item) => (
 									<RadioCardItem
 										value={item.value}
 										key={item.value}
 										className={cx(
-											"!w-fit !px-2.5 !py-2 text-sm text-gray-900 dark:text-gray-50",
+											"w-fit! px-2!.5 py-2! text-sm text-gray-900 dark:text-gray-50",
 											"data-[state=checked]:bg-blue-500 data-[state=checked]:text-white data-[state=checked]:dark:bg-blue-500 data-[state=checked]:dark:text-white"
 										)}
 									>
@@ -141,13 +141,13 @@ export default function Employees() {
 							<legend className="text-sm font-medium text-gray-900 dark:text-gray-50">
 								How many emails do you send per month?
 							</legend>
-							<RadioCardGroup defaultValue={emails[3].value} className="!flex !flex-wrap !gap-3">
+							<RadioCardGroup defaultValue={emails[3].value} className="flex! flex-wrap! gap-3!">
 								{emails.map((item) => (
 									<RadioCardItem
 										value={item.value}
 										key={item.value}
 										className={cx(
-											"!w-fit !px-2.5 !py-2 text-sm text-gray-900 dark:text-gray-50",
+											"w-fit! px-2!.5 py-2! text-sm text-gray-900 dark:text-gray-50",
 											"data-[state=checked]:bg-blue-500 data-[state=checked]:text-white data-[state=checked]:dark:bg-blue-500 data-[state=checked]:dark:text-white"
 										)}
 									>

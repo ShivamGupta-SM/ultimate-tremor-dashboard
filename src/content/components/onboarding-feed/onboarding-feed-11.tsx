@@ -134,7 +134,7 @@ export default function Example() {
 
 	return (
 		<div className="obfuscate">
-			<div className="!mx-auto max-w-xl" key={`header-${animationKey}`}>
+			<div className="mx-auto! max-w-xl" key={`header-${animationKey}`}>
 				<div style={{ animationDuration: "500ms" }} className="motion-safe:animate-revealBottom">
 					<h1 className="text-base font-semibold text-gray-900 dark:text-gray-50 sm:text-xl">
 						Which products are you interested in?
@@ -181,7 +181,7 @@ export default function Example() {
 				<Button
 					variant="secondary"
 					onClick={resetAnimation}
-					className="group !mx-auto mt-8 flex gap-2"
+					className="group mx-auto! mt-8 flex gap-2"
 				>
 					<RiRefreshLine
 						aria-hidden="true"

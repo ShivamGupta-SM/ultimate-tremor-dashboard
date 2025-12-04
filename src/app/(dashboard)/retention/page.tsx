@@ -257,6 +257,7 @@ export default function CohortRetention() {
 								<TableRow key={cohortKey} className="h-full">
 									<TableCell className="sticky left-0 z-10 h-full bg-white p-0 sm:min-w-56 dark:bg-gray-950">
 										<button
+											type="button"
 											className={cx(
 												"group relative -ml-2 h-full w-full rounded p-2 text-left transition hover:bg-gray-100 focus-visible:bg-gray-100 hover:dark:bg-gray-900 focus-visible:dark:bg-gray-900",
 												focusRing

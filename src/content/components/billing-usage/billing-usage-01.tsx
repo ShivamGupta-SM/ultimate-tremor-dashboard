@@ -65,7 +65,7 @@ export default function Example() {
 				</p>
 				<div className="mt-6 grid grid-cols-1 gap-4 sm:max-w-3xl sm:grid-cols-2">
 					{usage.map((item) => (
-						<Card key={item.id} className="!p-4 hover:bg-gray-50 hover:dark:bg-gray-900">
+						<Card key={item.id} className="p-4! hover:bg-gray-50 hover:dark:bg-gray-900">
 							<p className="text-sm text-gray-500 dark:text-gray-500">
 								<a href={item.href} className="focus:outline-none">
 									{/* extend link to entire card */}

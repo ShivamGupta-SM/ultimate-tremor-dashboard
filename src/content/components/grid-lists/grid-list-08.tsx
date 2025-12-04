@@ -185,10 +185,10 @@ export default function Example() {
 					{data.length}
 				</span>
 			</div>
-			<Divider className="!my-4" />
+			<Divider className="my-4!" />
 			<dl className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
 				{data.map((item) => (
-					<Card key={item.name} className="flex flex-col justify-between overflow-hidden !p-0">
+					<Card key={item.name} className="flex flex-col justify-between overflow-hidden p-0!">
 						<div className="p-6">
 							<div className="flex flex-wrap items-center justify-between gap-4">
 								<div className="flex items-center space-x-3">

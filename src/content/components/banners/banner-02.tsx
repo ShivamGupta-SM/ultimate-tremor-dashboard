@@ -23,7 +23,7 @@ export default function Example() {
 			<Card className="bg-gray-50 dark:bg-gray-900">
 				<div className="absolute right-0 top-0 pr-3 pt-3">
 					<Button
-						className="!p-1 !text-gray-500 hover:!text-gray-700 dark:!text-gray-500 hover:dark:!text-gray-300"
+						className="p-1! text-gray-500! hover:text-gray-700! dark:text-gray-500! hover:dark:text-gray-300!"
 						variant="ghost"
 						onClick={() => setIsOpen(false)}
 						aria-label="Close"

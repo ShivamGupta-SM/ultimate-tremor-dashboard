@@ -116,21 +116,21 @@ export default function Example() {
 							<TableHeaderCell
 								scope="row"
 								colSpan={6}
-								className="border-transparent text-right !font-normal !text-gray-600 dark:border-transparent dark:!text-gray-400"
+								className="border-transparent text-right font-normal! text-gray-600! dark:border-transparent dark:text-gray-400!"
 							>
 								Subtotal
 							</TableHeaderCell>
-							<TableCell className="text-right !font-normal">$22,049.00</TableCell>
+							<TableCell className="text-right font-normal!">$22,049.00</TableCell>
 						</TableRow>
 						<TableRow>
 							<TableHeaderCell
 								scope="row"
 								colSpan={6}
-								className="border-transparent text-right !font-normal !text-gray-600 dark:border-transparent dark:!text-gray-400"
+								className="border-transparent text-right font-normal! text-gray-600! dark:border-transparent dark:text-gray-400!"
 							>
 								VAT (7.7%)
 							</TableHeaderCell>
-							<TableCell className="text-right !font-normal">$1,697.77</TableCell>
+							<TableCell className="text-right font-normal!">$1,697.77</TableCell>
 						</TableRow>
 						<TableRow>
 							<TableHeaderCell

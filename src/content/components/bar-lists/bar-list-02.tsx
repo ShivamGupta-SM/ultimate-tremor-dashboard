@@ -137,7 +137,7 @@ const FilterScroll = React.forwardRef(({ children }: React.PropsWithChildren, fo
 				{children}
 			</div>
 			<div
-				className="pointer-events-none absolute bottom-0 left-0 h-16 w-full bg-gradient-to-t from-white"
+				className="pointer-events-none absolute bottom-0 left-0 h-16 w-full bg-linear-to-t from-white"
 				style={{ opacity: 1 - scrollProgress ** 2 }}
 			></div>
 		</>
@@ -154,18 +154,18 @@ export default function Example() {
 	const mainListContainer = React.useRef<HTMLDivElement>(null)
 	return (
 		<div className="obfuscate">
-			<Card className="!p-0 sm:mx-auto sm:max-w-lg">
+			<Card className="p-0! sm:mx-auto sm:max-w-lg">
 				<div className="flex items-center justify-between border-b border-gray-200 p-6 dark:border-gray-900">
 					<p className="font-medium text-gray-900 dark:text-gray-50">Top pages</p>
 					<p className="text-xs font-medium uppercase text-gray-500 dark:text-gray-500">Visitors</p>
 				</div>
 				<BarList data={pages.slice(0, 5)} valueFormatter={valueFormatter} className="p-6" />
-				<div className="absolute inset-x-0 bottom-0 flex justify-center rounded-b-lg bg-gradient-to-t from-white to-transparent dark:from-[#090E1A] py-7">
+				<div className="absolute inset-x-0 bottom-0 flex justify-center rounded-b-lg bg-linear-to-t from-white to-transparent dark:from-[#090E1A] py-7">
 					<Dialog>
 						<DialogTrigger asChild>
 							<Button variant="secondary">Show more</Button>
 						</DialogTrigger>
-						<DialogContent className="!p-0">
+						<DialogContent className="p-0!">
 							<DialogHeader className="border-b border-gray-200 px-6 pb-4 pt-6 dark:border-gray-900">
 								<DialogTitle className="flex items-center justify-between">
 									<p className="text-base font-medium text-gray-900 dark:text-gray-50">Pages</p>

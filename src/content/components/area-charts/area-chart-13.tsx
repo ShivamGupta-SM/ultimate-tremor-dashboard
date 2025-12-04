@@ -281,7 +281,7 @@ const tabs = [
 export default function Example() {
 	return (
 		<div className="obfuscate">
-			<Card className="!p-0">
+			<Card className="p-0!">
 				<div className="p-6">
 					<h1 className="font-medium text-gray-900 dark:text-gray-50">Monitoring</h1>
 					<p className="text-sm/6 text-gray-500 dark:text-gray-500">
@@ -326,7 +326,7 @@ export default function Example() {
 								yAxisWidth={45}
 								valueFormatter={tab.valueFormatter}
 								fill="solid"
-								className="mt-10 hidden !h-72 sm:block"
+								className="mt-10 hidden h-72! sm:block"
 							/>
 							<AreaChart
 								data={data}
@@ -338,7 +338,7 @@ export default function Example() {
 								startEndOnly={true}
 								valueFormatter={tab.valueFormatter}
 								fill="solid"
-								className="mt-6 !h-72 sm:hidden"
+								className="mt-6 h-72! sm:hidden"
 							/>
 						</TabsContent>
 					))}

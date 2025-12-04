@@ -104,7 +104,7 @@ export default function Example() {
 					showYAxis={false}
 					startEndOnly={true}
 					fill="solid"
-					className="mt-6 !h-32"
+					className="mt-6 h-32!"
 				/>
 				<ul className="mt-4 divide-y divide-gray-200 text-sm text-gray-500 dark:divide-gray-800 dark:text-gray-500">
 					{summary.map((item) => (

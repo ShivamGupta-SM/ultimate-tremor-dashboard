@@ -191,7 +191,7 @@ export default function Example() {
 							</div>
 						</div>
 					</div>
-					<Divider className="!my-10" />
+					<Divider className="my-10!" />
 					<div className="flex items-center justify-end space-x-4">
 						<Button variant="secondary">Cancel</Button>
 						<Button>Save settings</Button>

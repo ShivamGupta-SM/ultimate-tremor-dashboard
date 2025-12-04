@@ -107,12 +107,6 @@ const workspaces = [
 	//array-end
 ]
 
-declare module "@tanstack/react-table" {
-	interface ColumnMeta<_TData extends RowData, _TValue> {
-		align: string
-	}
-}
-
 const workspacesColumns = [
 	//array-start
 	{

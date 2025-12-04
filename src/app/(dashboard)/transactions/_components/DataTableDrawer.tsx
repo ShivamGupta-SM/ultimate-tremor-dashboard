@@ -67,8 +67,8 @@ export function DataTableDrawer({ open, onOpenChange, datas }: DataTableDrawerPr
 					<File className="size-5 text-gray-700 dark:text-gray-300" aria-hidden={true} />
 				</span>
 				<div className="truncate pr-20">
-					<p className="truncate text-xs font-medium text-gray-900 hover:underline hover:underline-offset-4 dark:text-gray-50">
-						<a href="#">{file.name}</a>
+					<p className="truncate text-xs font-medium text-gray-900 dark:text-gray-50">
+						<button type="button" className="hover:underline hover:underline-offset-4">{file.name}</button>
 					</p>
 					<p className="mt-0.5 text-xs text-gray-500 dark:text-gray-500">{file.size} bytes</p>
 				</div>

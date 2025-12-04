@@ -114,7 +114,7 @@ const LegendItem = ({ name, color, onClick }: LegendItemProps) => {
 		>
 			<span className="text-xs text-gray-700 dark:text-gray-300">Low</span>
 			<span
-				className={cx(getGradientColorClassName(color), "h-1.5 w-14 rounded-full bg-gradient-to-r")}
+				className={cx(getGradientColorClassName(color), "h-1.5 w-14 rounded-full bg-linear-to-r")}
 			/>
 			<span className="text-xs text-gray-700 dark:text-gray-300">High</span>
 		</div>

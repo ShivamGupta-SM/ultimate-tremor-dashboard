@@ -113,7 +113,7 @@ export default function Example() {
 					valueFormatter={valueFormatter}
 					showLegend={false}
 					showYAxis={false}
-					className="mt-6 !h-48"
+					className="mt-6 h-48!"
 				/>
 				<div className="justify-betwee mt-4 flex gap-6">
 					<ul className="mt-2 w-full divide-y divide-gray-200 truncate text-sm text-gray-500 dark:divide-gray-800 dark:text-gray-500">

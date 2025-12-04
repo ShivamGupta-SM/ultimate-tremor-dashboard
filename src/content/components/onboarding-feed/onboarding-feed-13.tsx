@@ -70,7 +70,7 @@ export default function Example() {
 		<div className="obfuscate">
 			<div className="py-16 sm:mx-auto sm:max-w-2xl">
 				<div className="relative mx-auto w-fit rounded-full bg-gray-50/50 p-1 shadow-md shadow-black/10 ring-1 ring-black/10 dark:bg-gray-900 dark:ring-gray-800">
-					<div className="w-fit rounded-full bg-gradient-to-b from-blue-400 to-blue-600 p-3 shadow-sm shadow-blue-500/50 ring-1 ring-inset ring-white/25">
+					<div className="w-fit rounded-full bg-linear-to-b from-blue-400 to-blue-600 p-3 shadow-sm shadow-blue-500/50 ring-1 ring-inset ring-white/25">
 						<RiContrast2Line className="size-8 text-white" aria-hidden="true" />
 					</div>
 				</div>

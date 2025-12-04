@@ -106,22 +106,22 @@ export default function Example() {
 				<Table className="mt-4">
 					<TableHead>
 						<TableRow>
-							<TableHeaderCell className="!px-0">Product</TableHeaderCell>
-							<TableHeaderCell className="!px-0 text-right">Charge</TableHeaderCell>
+							<TableHeaderCell className="px-0!">Product</TableHeaderCell>
+							<TableHeaderCell className="px-0! text-right">Charge</TableHeaderCell>
 						</TableRow>
 					</TableHead>
 					<TableBody>
 						<TableRow>
-							<TableCell className="!px-0">Database Written Data</TableCell>
-							<TableCell className="!px-0 text-right">$8.40</TableCell>
+							<TableCell className="px-0!">Database Written Data</TableCell>
+							<TableCell className="px-0! text-right">$8.40</TableCell>
 						</TableRow>
 						<TableRow>
-							<TableCell className="!px-0">Database Data Transfer</TableCell>
-							<TableCell className="!px-0 text-right">$0.40</TableCell>
+							<TableCell className="px-0!">Database Data Transfer</TableCell>
+							<TableCell className="px-0! text-right">$0.40</TableCell>
 						</TableRow>
 						<TableRow>
-							<TableCell className="!px-0">Data Transfer</TableCell>
-							<TableCell className="!px-0 text-right">$0.00</TableCell>
+							<TableCell className="px-0!">Data Transfer</TableCell>
+							<TableCell className="px-0! text-right">$0.00</TableCell>
 						</TableRow>
 					</TableBody>
 				</Table>

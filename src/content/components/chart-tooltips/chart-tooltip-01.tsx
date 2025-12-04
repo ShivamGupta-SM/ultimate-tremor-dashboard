@@ -111,7 +111,7 @@ export default function Example() {
 				<Button
 					variant="light"
 					onClick={() => setShowDemo(!showDemo)}
-					className="group !rounded-full !bg-gray-100 !text-gray-500 hover:!bg-gray-100 dark:!bg-gray-900 dark:!text-gray-500 hover:dark:!bg-gray-900"
+					className="group rounded-full! bg-gray-100! text-gray-500! hover:bg-gray-100! dark:bg-gray-900! dark:text-gray-500! hover:dark:bg-gray-900!"
 				>
 					<RiArrowDownSLine
 						aria-hidden={true}
@@ -125,7 +125,7 @@ export default function Example() {
 			{showDemo ? (
 				<>
 					<BarChart
-						className="mt-12 hidden !h-72 sm:block"
+						className="mt-12 hidden h-72! sm:block"
 						data={data}
 						index="date"
 						categories={["Running"]}
@@ -135,7 +135,7 @@ export default function Example() {
 						showLegend={false}
 					/>
 					<BarChart
-						className="mt-12 !h-72 sm:hidden"
+						className="mt-12 h-72! sm:hidden"
 						data={data}
 						index="date"
 						categories={["Running"]}

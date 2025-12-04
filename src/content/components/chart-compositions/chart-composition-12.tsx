@@ -318,7 +318,7 @@ export default function Example() {
 							name={id}
 							id={id}
 							defaultValue={defaultValue}
-							className={`-ml-px !w-${width} rounded-none rounded-r-md !py-1.5 !shadow-none`}
+							className={`-ml-px w-!${width} rounded-none rounded-r-md !py-1.5 !shadow-none`}
 						>
 							{options.map(({ value, label }) => (
 								<option key={value} value={value}>
@@ -329,7 +329,7 @@ export default function Example() {
 					</span>
 				))}
 			</div>
-			<Card className="mt-6 overflow-hidden !p-0">
+			<Card className="mt-6 overflow-hidden p-0!">
 				<div className="p-6">
 					<AreaChart
 						data={data}

@@ -7,6 +7,10 @@ import { TabNavigation, TabNavigationLink } from "@/components/TabNavigation"
 
 const navigationSettings = [
 	{ name: "General", href: siteConfig.baseLinks.settings.general },
+	{ name: "Account", href: siteConfig.baseLinks.settings.account },
+	{ name: "Security", href: siteConfig.baseLinks.settings.security },
+	{ name: "Sessions", href: siteConfig.baseLinks.settings.sessions },
+	{ name: "API Keys", href: siteConfig.baseLinks.settings.apiKeys },
 	{ name: "Billing & Usage", href: siteConfig.baseLinks.settings.billing },
 	{ name: "Users", href: siteConfig.baseLinks.settings.users },
 	{ name: "Audit Log", href: siteConfig.baseLinks.settings.audit },

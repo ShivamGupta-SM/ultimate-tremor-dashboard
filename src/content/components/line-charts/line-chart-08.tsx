@@ -392,7 +392,7 @@ export default function Example() {
 						valueFormatter={valueFormatter}
 						yAxisWidth={55}
 						showLegend={false}
-						className="hidden !h-72 sm:block"
+						className="hidden h-72! sm:block"
 					/>
 					<LineChart
 						data={data}
@@ -403,7 +403,7 @@ export default function Example() {
 						showYAxis={false}
 						showLegend={false}
 						startEndOnly={true}
-						className="!h-72 sm:hidden"
+						className="h-72! sm:hidden"
 					/>
 				</Card>
 				<Card className="lg:col-span-1">

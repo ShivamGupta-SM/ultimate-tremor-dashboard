@@ -417,7 +417,7 @@ export default function Example() {
 				valueFormatter={valueFormatter}
 				yAxisWidth={60}
 				onValueChange={() => {}}
-				className="mt-8 hidden !h-96 sm:block"
+				className="mt-8 hidden h-96! sm:block"
 			/>
 			<LineChart
 				data={filterData(dateRange?.from, dateRange?.to, data)}
@@ -428,7 +428,7 @@ export default function Example() {
 				showYAxis={false}
 				showLegend={false}
 				startEndOnly={true}
-				className="mt-8 !h-72 sm:hidden"
+				className="mt-8 h-72! sm:hidden"
 			/>
 		</div>
 	)

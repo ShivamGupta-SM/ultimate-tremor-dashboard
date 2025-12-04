@@ -953,7 +953,7 @@ export default function Example() {
 					showYAxis={false}
 					showGridLines={false}
 					valueFormatter={valueFormatter}
-					className="mt-2 !h-36"
+					className="mt-2 h-36!"
 				/>
 			</div>
 			<div>
@@ -969,7 +969,7 @@ export default function Example() {
 					showYAxis={false}
 					showGridLines={false}
 					valueFormatter={valueFormatter}
-					className="mt-2 !h-36"
+					className="mt-2 h-36!"
 				/>
 			</div>
 			<div>
@@ -985,7 +985,7 @@ export default function Example() {
 					showYAxis={false}
 					showGridLines={false}
 					valueFormatter={valueFormatter}
-					className="mt-2 !h-36"
+					className="mt-2 h-36!"
 				/>
 			</div>
 		</Card>

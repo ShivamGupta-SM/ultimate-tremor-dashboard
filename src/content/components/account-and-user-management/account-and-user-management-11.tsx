@@ -109,7 +109,7 @@ export default function Example() {
 							/>
 						</div>
 					</div>
-					<Divider className="!my-12" />
+					<Divider className="my-12!" />
 					<div>
 						<h2 className="mt-6 text-lg font-semibold text-gray-900 dark:text-gray-50">
 							Notifications

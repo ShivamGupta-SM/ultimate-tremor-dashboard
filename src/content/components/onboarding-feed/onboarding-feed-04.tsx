@@ -72,7 +72,7 @@ export default function Example() {
 							<AccordionItem
 								value={step.title}
 								key={step.title}
-								className="rounded-md border !border-gray-300 !px-4 !shadow-sm dark:!border-gray-800"
+								className="rounded-md border border-gray-300! px-4! shadow-sm! dark:border-gray-800!"
 							>
 								<AccordionTrigger>
 									<div className="flex items-center space-x-2">
@@ -88,7 +88,7 @@ export default function Example() {
 										</p>
 									</div>
 								</AccordionTrigger>
-								<AccordionContent className="!pb-4 !pt-2">
+								<AccordionContent className="pb-4! pt-2!">
 									<div className="flex items-center justify-center rounded-md bg-gray-50 px-4 py-5 ring-1 ring-inset ring-gray-200 dark:bg-gray-900 dark:ring-gray-800">
 										<div className="max-w-xs text-center">
 											{/* custom color used to optimize this edge case */}
@@ -113,7 +113,7 @@ export default function Example() {
 							<AccordionItem
 								value={step.title}
 								key={step.title}
-								className="rounded-md border !border-gray-300 !px-4 !shadow-sm dark:!border-gray-800"
+								className="rounded-md border border-gray-300! px-4! shadow-sm! dark:border-gray-800!"
 							>
 								<AccordionTrigger>
 									<div className="flex items-center space-x-2">
@@ -126,7 +126,7 @@ export default function Example() {
 										</p>
 									</div>
 								</AccordionTrigger>
-								<AccordionContent className="!pb-4 !pt-2">
+								<AccordionContent className="pb-4! pt-2!">
 									<div className="flex items-center justify-center rounded-md bg-gray-50 px-4 py-5 ring-1 ring-inset ring-gray-200 dark:bg-gray-900 dark:ring-gray-800">
 										<div className="max-w-xs text-center">
 											<step.icon
@@ -148,7 +148,7 @@ export default function Example() {
 							<AccordionItem
 								value={step.title}
 								key={step.title}
-								className="rounded-md !border !border-gray-300 !px-4 shadow-sm dark:!border-gray-800"
+								className="rounded-md border! border-gray-300! px-4! shadow-sm dark:border-gray-800!"
 							>
 								<AccordionTrigger>
 									<div className="flex items-center space-x-2">

@@ -231,7 +231,7 @@ const valueFormatter = (number: number) => `$${Intl.NumberFormat("us").format(nu
 export default function Example() {
 	return (
 		<div className="obfuscate">
-			<Card className="overflow-hidden !p-0 sm:mx-auto sm:max-w-xl">
+			<Card className="overflow-hidden p-0! sm:mx-auto sm:max-w-xl">
 				<div className="rounded-t-md bg-gray-50 p-6 dark:bg-[#090E1A]">
 					<h1 className="font-semibold text-gray-900 dark:text-gray-50">Sales alerts</h1>
 					<p className="text-sm/6 text-gray-500 dark:text-gray-500">
@@ -259,7 +259,7 @@ export default function Example() {
 								showLegend={false}
 								showYAxis={false}
 								fill="solid"
-								className="mt-2 hidden !h-48 sm:block"
+								className="mt-2 hidden h-48! sm:block"
 							/>
 							<AreaChart
 								data={region.data}
@@ -270,7 +270,7 @@ export default function Example() {
 								showYAxis={false}
 								startEndOnly={true}
 								fill="solid"
-								className="mt-2 !h-48 sm:hidden"
+								className="mt-2 h-48! sm:hidden"
 							/>
 							<div className="mt-4 space-y-4 sm:space-y-0">
 								{region.alertTexts.map((item) => (

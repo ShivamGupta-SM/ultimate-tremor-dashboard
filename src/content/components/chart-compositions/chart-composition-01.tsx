@@ -416,7 +416,7 @@ export default function Example() {
 				valueFormatter={valueFormatter}
 				yAxisWidth={60}
 				onValueChange={() => {}}
-				className="mt-6 hidden !h-96 sm:block"
+				className="mt-6 hidden h-96! sm:block"
 			/>
 			<LineChart
 				data={data}
@@ -427,7 +427,7 @@ export default function Example() {
 				showYAxis={false}
 				showLegend={false}
 				startEndOnly={true}
-				className="mt-6 !h-72 sm:hidden"
+				className="mt-6 h-72! sm:hidden"
 			/>
 			<TableRoot className="mt-8">
 				<Table>

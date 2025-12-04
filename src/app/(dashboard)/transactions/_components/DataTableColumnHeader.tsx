@@ -18,12 +18,13 @@ export function DataTableColumnHeader<TData, TValue>({
 	}
 
 	return (
-		<div
+		<button
+			type="button"
 			onClick={column.getToggleSortingHandler()}
 			className={cx(
 				column.columnDef.enableSorting === true
 					? "-mx-2 inline-flex cursor-pointer select-none items-center gap-2 rounded-md px-2 py-1 hover:bg-gray-100 hover:dark:bg-gray-800"
-					: ""
+					: "inline-flex items-center gap-2"
 			)}
 		>
 			<span>{title}</span>
@@ -45,6 +46,6 @@ export function DataTableColumnHeader<TData, TValue>({
 					/>
 				</div>
 			) : null}
-		</div>
+		</button>
 	)
 }

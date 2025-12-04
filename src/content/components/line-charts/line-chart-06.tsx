@@ -124,7 +124,7 @@ const valueFormatter = (number: number) => `$${Intl.NumberFormat("us").format(nu
 export default function Example() {
 	return (
 		<div className="obfuscate">
-			<Card className="!p-0">
+			<Card className="p-0!">
 				<div className="p-6">
 					<h3 className="text-sm text-gray-500 dark:text-gray-500">Portfolio performance</h3>
 					<p className="mt-1 text-3xl font-semibold text-gray-900 dark:text-gray-50">$37,081.89</p>
@@ -153,7 +153,7 @@ export default function Example() {
 									yAxisWidth={40}
 									tickGap={10}
 									showLegend={false}
-									className="hidden !h-72 sm:block"
+									className="hidden h-72! sm:block"
 								/>
 								<LineChart
 									data={tab.dataRange}
@@ -164,7 +164,7 @@ export default function Example() {
 									showYAxis={false}
 									showLegend={false}
 									startEndOnly={true}
-									className="!h-72 sm:hidden"
+									className="h-72! sm:hidden"
 								/>
 							</TabsContent>
 						))}

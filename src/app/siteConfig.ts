@@ -52,6 +52,17 @@ export const siteConfig = {
 			billing: "/settings/billing",
 			users: "/settings/users",
 			audit: "/settings/audit",
+			account: "/settings/account",
+			security: "/settings/security",
+			sessions: "/settings/sessions",
+			apiKeys: "/settings/api-keys",
+		},
+
+		// Organization/Team routes
+		organization: {
+			list: "/organization",
+			settings: "/organization/settings",
+			members: "/organization/members",
 		},
 
 		// Marketing routes (from template-database-main)
@@ -60,8 +71,18 @@ export const siteConfig = {
 			pricing: "/pricing",
 		},
 
-		// Auth
+		// Component showcase
+		components: {
+			overview: "/components",
+			auth: "/components/auth",
+		},
+
+		// Auth routes
 		login: "/login",
+		signup: "/signup",
+		magicLink: "/magic-link",
+		forgotPassword: "/forgot-password",
+		resetPassword: "/reset-password",
 	},
 }
 

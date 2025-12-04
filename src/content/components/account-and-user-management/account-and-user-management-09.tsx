@@ -119,7 +119,7 @@ export default function Example() {
 							<Button className="text-base sm:text-sm">Invite</Button>
 						</div>
 					</form>
-					<Divider className="!my-10" />
+					<Divider className="my-10!" />
 					<h2 className="mt-6 font-semibold text-gray-900 dark:text-gray-50">Existing users</h2>
 					<div className="mt-4 sm:flex sm:items-center sm:space-x-2">
 						<Input placeholder="Search users..." type="search" />

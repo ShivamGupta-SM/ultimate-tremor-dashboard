@@ -213,7 +213,7 @@ export default function Example() {
 											}}
 											className={cx(
 												header.column.getCanSort() ? "cursor-pointer select-none" : "",
-												"!px-0.5 !py-1.5"
+												"px-0!.5 py-1!.5"
 											)}
 											tabIndex={header.column.getCanSort() ? 0 : -1}
 											aria-sort={getAriaSortValue(header.column.getIsSorted())}

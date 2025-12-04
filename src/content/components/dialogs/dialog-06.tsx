@@ -22,11 +22,11 @@ export default function Example() {
 	return (
 		<div className="obfuscate">
 			{/* first card only for demo purpose */}
-			<Card className="!p-0 sm:mx-auto sm:max-w-5xl">
+			<Card className="p-0! sm:mx-auto sm:max-w-5xl">
 				<div className="absolute right-3 top-3">
 					<Button
 						variant="ghost"
-						className="!p-2 !text-gray-400 hover:!text-gray-500 dark:!text-gray-600 hover:dark:!text-gray-500"
+						className="p-2! text-gray-400! hover:text-gray-500! dark:text-gray-600! hover:dark:text-gray-500!"
 						aria-label="close"
 					>
 						<RiCloseLine className="size-5 shrink-0" />
@@ -171,7 +171,7 @@ export default function Example() {
 				<Button
 					variant="light"
 					onClick={() => setShowDemo(!showDemo)}
-					className="group !rounded-full !bg-gray-100 !text-gray-500 hover:!bg-gray-100 dark:!bg-gray-900 dark:!text-gray-500 hover:dark:!bg-gray-900"
+					className="group rounded-full! bg-gray-100! text-gray-500! hover:bg-gray-100! dark:bg-gray-900! dark:text-gray-500! hover:dark:bg-gray-900!"
 				>
 					<RiArrowDownSLine
 						aria-hidden={true}
@@ -188,10 +188,10 @@ export default function Example() {
 						<DialogTrigger asChild>
 							<Button variant="secondary">Open Dialog</Button>
 						</DialogTrigger>
-						<DialogContent className="!p-0 sm:max-w-5xl">
+						<DialogContent className="p-0! sm:max-w-5xl">
 							<DialogClose asChild>
 								<Button
-									className="!absolute !right-3 !top-3 !p-2 !text-gray-400 hover:!text-gray-500 dark:!text-gray-600 hover:dark:!text-gray-500"
+									className="absolute! right-3! top-3! p-2! text-gray-400! hover:text-gray-500! dark:text-gray-600! hover:dark:text-gray-500!"
 									variant="ghost"
 								>
 									<RiCloseLine className="size-5 shrink-0" />

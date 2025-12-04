@@ -84,10 +84,10 @@ export default function Example() {
 							<TableBody>
 								{data.map((member) => (
 									<TableRow key={member.name}>
-										<TableCell className="!py-2.5">{member.name}</TableCell>
-										<TableCell className="!py-2.5 text-right">{member.quantity}</TableCell>
-										<TableCell className="!py-2.5 text-right">{member.unit}</TableCell>
-										<TableCell className="!py-2.5 text-right">{member.price}</TableCell>
+										<TableCell className="py-2!.5">{member.name}</TableCell>
+										<TableCell className="py-2!.5 text-right">{member.quantity}</TableCell>
+										<TableCell className="py-2!.5 text-right">{member.unit}</TableCell>
+										<TableCell className="py-2!.5 text-right">{member.price}</TableCell>
 									</TableRow>
 								))}
 							</TableBody>
@@ -105,7 +105,7 @@ export default function Example() {
 							</TableFoot>
 						</Table>
 					</TableRoot>
-					<Divider className="!my-10" />
+					<Divider className="my-10!" />
 					<div className="sm:flex sm:items-start sm:justify-between sm:space-x-10">
 						<div>
 							<h2 className="font-semibold text-gray-900 dark:text-gray-50">Payment method</h2>
@@ -141,18 +141,18 @@ export default function Example() {
 						</TableHead>
 						<TableBody>
 							<TableRow>
-								<TableCell className="!py-2.5">MasterCard</TableCell>
-								<TableCell className="flex items-center gap-1.5 !py-2.5">
+								<TableCell className="py-2!.5">MasterCard</TableCell>
+								<TableCell className="flex items-center gap-1.5 py-2!.5">
 									<RiCheckboxCircleFill
 										className="size-4 text-emerald-500 dark:text-emerald-500"
 										aria-hidden={true}
 									/>
 									Active
 								</TableCell>
-								<TableCell className="!py-2.5">Credit</TableCell>
-								<TableCell className="!py-2.5">1234</TableCell>
-								<TableCell className="!py-2.5">1/2028</TableCell>
-								<TableCell className="!py-2.5 text-right">
+								<TableCell className="py-2!.5">Credit</TableCell>
+								<TableCell className="py-2!.5">1234</TableCell>
+								<TableCell className="py-2!.5">1/2028</TableCell>
+								<TableCell className="py-2!.5 text-right">
 									<a
 										href="#"
 										className="font-medium text-blue-500 hover:text-blue-600 dark:text-blue-500 hover:dark:text-blue-600"

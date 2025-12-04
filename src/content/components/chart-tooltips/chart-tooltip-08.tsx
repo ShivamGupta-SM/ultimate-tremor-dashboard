@@ -248,7 +248,7 @@ const CustomTooltip = ({ active, payload, label }: TooltipProps) => {
 				<span className="font-medium text-gray-900 dark:text-gray-50">Status</span>
 				<span className="text-gray-500 dark:text-gray-500">{label}</span>
 			</p>
-			<Divider className="!my-3" />
+			<Divider className="my-3!" />
 			<div className="space-y-2">
 				{data.map((item, index) => (
 					<div key={index} className="flex items-center space-x-2.5">
@@ -327,7 +327,7 @@ export default function Example() {
 				<Button
 					variant="light"
 					onClick={() => setShowDemo(!showDemo)}
-					className="group !rounded-full !bg-gray-100 !text-gray-500 hover:!bg-gray-100 dark:!bg-gray-900 dark:!text-gray-500 hover:dark:!bg-gray-900"
+					className="group rounded-full! bg-gray-100! text-gray-500! hover:bg-gray-100! dark:bg-gray-900! dark:text-gray-500! hover:dark:bg-gray-900!"
 					tabIndex={0}
 				>
 					<RiArrowDownSLine
@@ -342,7 +342,7 @@ export default function Example() {
 			{showDemo ? (
 				<>
 					<BarChart
-						className="mt-12 hidden !h-72 sm:block"
+						className="mt-12 hidden h-72! sm:block"
 						data={formattedArray}
 						index="date"
 						categories={["completed", "in progress", "on hold"]}
@@ -353,7 +353,7 @@ export default function Example() {
 						customTooltip={CustomTooltip}
 					/>
 					<BarChart
-						className="mt-12 !h-80 sm:hidden"
+						className="mt-12 h-80! sm:hidden"
 						data={formattedArray}
 						index="date"
 						categories={["completed", "in progress", "on hold"]}

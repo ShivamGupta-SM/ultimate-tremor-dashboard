@@ -291,7 +291,7 @@ const capacityIcon = {
 export default function Example() {
 	return (
 		<div className="obfuscate">
-			<Card className="!p-0">
+			<Card className="p-0!">
 				<div className="p-6">
 					<h3 className="text-lg font-semibold text-gray-900 dark:text-gray-50">Workspaces</h3>
 					<p className="text-sm text-gray-500 dark:text-gray-500">
