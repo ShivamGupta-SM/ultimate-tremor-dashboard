@@ -1,9 +1,7 @@
 import type { Metadata } from "next"
 import localFont from "next/font/local"
-import { ThemeProvider } from "next-themes"
-import { NuqsAdapter } from "nuqs/adapters/next/app"
-import { QueryProvider } from "@/lib/query-client"
 import "./globals.css"
+import { Providers } from "./providers"
 import { siteConfig } from "./siteConfig"
 
 const geistSans = localFont({
@@ -54,11 +52,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 			<body
 				className={`${geistSans.variable} ${geistMono.variable} h-full bg-white antialiased dark:bg-gray-950`}
 			>
-				<ThemeProvider defaultTheme="system" disableTransitionOnChange attribute="class">
-					<QueryProvider>
-						<NuqsAdapter>{children}</NuqsAdapter>
-					</QueryProvider>
-				</ThemeProvider>
+				<Providers>{children}</Providers>
 			</body>
 		</html>
 	)
